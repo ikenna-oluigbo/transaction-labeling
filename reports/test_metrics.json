@@ -1,0 +1,141 @@
+{
+  "n_dev": 6304,
+  "n_test": 1577,
+  "test_starts_at": "2026-05-24T10:06:22+00:00",
+  "model": {
+    "accuracy": 0.9512,
+    "macro_f1": 0.9317
+  },
+  "accuracy_95_interval": [
+    0.9404,
+    0.9613
+  ],
+  "merchant_lookup_baseline": {
+    "accuracy": 0.9252,
+    "macro_f1": 0.8888
+  },
+  "known_merchants": {
+    "n": 1500,
+    "accuracy": 0.9607
+  },
+  "new_merchants": {
+    "n": 77,
+    "accuracy": 0.7662
+  },
+  "optional_fields_missing": {
+    "accuracy": 0.9531,
+    "macro_f1": 0.9373
+  },
+  "errors": {
+    "n": 77,
+    "predicted_the_usual_label_of_the_merchant": 52
+  },
+  "confidence": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.9512
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9848,
+      "accuracy": 0.9601
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9588,
+      "accuracy": 0.9649
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9309,
+      "accuracy": 0.9666
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8503,
+      "accuracy": 0.9672
+    }
+  ],
+  "per_class": {
+    "atm": {
+      "precision": 0.9481,
+      "recall": 0.9605,
+      "f1-score": 0.9542,
+      "support": 76.0
+    },
+    "betting": {
+      "precision": 0.9506,
+      "recall": 0.8851,
+      "f1-score": 0.9167,
+      "support": 87.0
+    },
+    "hairdresser": {
+      "precision": 1.0,
+      "recall": 0.9231,
+      "f1-score": 0.96,
+      "support": 26.0
+    },
+    "multimedia": {
+      "precision": 0.9587,
+      "recall": 0.9837,
+      "f1-score": 0.9711,
+      "support": 307.0
+    },
+    "others_shopping": {
+      "precision": 0.8636,
+      "recall": 0.6786,
+      "f1-score": 0.76,
+      "support": 28.0
+    },
+    "pharmacies": {
+      "precision": 0.9615,
+      "recall": 0.9615,
+      "f1-score": 0.9615,
+      "support": 26.0
+    },
+    "restaurants": {
+      "precision": 0.9294,
+      "recall": 0.9331,
+      "f1-score": 0.9312,
+      "support": 254.0
+    },
+    "supermarkets": {
+      "precision": 0.9599,
+      "recall": 0.9776,
+      "f1-score": 0.9687,
+      "support": 490.0
+    },
+    "tolls_gas_stations": {
+      "precision": 0.9419,
+      "recall": 0.9759,
+      "f1-score": 0.9586,
+      "support": 83.0
+    },
+    "transport_means": {
+      "precision": 0.9568,
+      "recall": 0.9118,
+      "f1-score": 0.9337,
+      "support": 170.0
+    },
+    "travel_means": {
+      "precision": 0.9333,
+      "recall": 0.9333,
+      "f1-score": 0.9333,
+      "support": 30.0
+    },
+    "accuracy": 0.9512,
+    "macro avg": {
+      "precision": 0.9458,
+      "recall": 0.9204,
+      "f1-score": 0.9317,
+      "support": 1577.0
+    },
+    "weighted avg": {
+      "precision": 0.9509,
+      "recall": 0.9512,
+      "f1-score": 0.9506,
+      "support": 1577.0
+    }
+  }
+}

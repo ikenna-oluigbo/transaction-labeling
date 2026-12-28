@@ -1,0 +1,17 @@
+split,model,scenario,accuracy,macro_f1,atm_recall,payments_called_atm,payments
+random,Without fallback,as sent,0.9346,0.913,0.9745,12,6029
+random,Without fallback,optional fields hidden,0.8872,0.8071,0.0073,0,6029
+random,Without fallback,amounts rounded,0.9172,0.8946,0.9745,77,6029
+random,Without fallback,both,0.8874,0.8074,0.0073,0,6029
+random,Shipped model,as sent,0.9346,0.913,0.9745,12,6029
+random,Shipped model,optional fields hidden,0.935,0.9144,0.9782,9,6029
+random,Shipped model,amounts rounded,0.9172,0.8946,0.9745,77,6029
+random,Shipped model,both,0.935,0.9144,0.9782,9,6029
+new_merchants,Without fallback,as sent,0.8344,0.7251,0.9491,13,6029
+new_merchants,Without fallback,optional fields hidden,0.6356,0.5362,0.0,0,6029
+new_merchants,Without fallback,amounts rounded,0.8163,0.7018,0.9491,104,6029
+new_merchants,Without fallback,both,0.6355,0.5362,0.0,0,6029
+new_merchants,Shipped model,as sent,0.8344,0.7251,0.9491,13,6029
+new_merchants,Shipped model,optional fields hidden,0.7628,0.6019,0.0,11,6029
+new_merchants,Shipped model,amounts rounded,0.8163,0.7018,0.9491,104,6029
+new_merchants,Shipped model,both,0.7628,0.6019,0.0,11,6029

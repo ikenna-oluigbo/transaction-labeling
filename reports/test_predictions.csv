@@ -1,0 +1,1578 @@
+title,amount_value,actual,predicted,usual_label,confidence
+BlaBlaCar Bus,-18.2,transport_means,transport_means,transport_means,0.873
+MC DONALD S,-12.87,restaurants,restaurants,restaurants,0.969
+Microsoft*Store,-27.72,multimedia,multimedia,multimedia,0.979
+carrefour city,-1958.44,supermarkets,supermarkets,supermarkets,0.97
+E. LECLERC,-6.55,supermarkets,supermarkets,supermarkets,0.984
+MONOPRIX,-3.14,supermarkets,supermarkets,supermarkets,0.959
+UBER   *TRIP,-6.12,transport_means,transport_means,transport_means,0.923
+E.LECLERC WEB,-8.76,supermarkets,supermarkets,supermarkets,0.913
+FRANPRIX,-12.23,supermarkets,supermarkets,supermarkets,0.949
+UBER   *ONE MEMBERSHIP,-10.96,transport_means,transport_means,transport_means,0.929
+LECLERC,-36.92,supermarkets,supermarkets,supermarkets,0.976
+EPICERIE,-2572.76,supermarkets,supermarkets,supermarkets,0.899
+GOOGLE*GOOGLE PLAY APP,-6.53,multimedia,multimedia,multimedia,0.992
+INTERMARCHE,-3.08,supermarkets,supermarkets,supermarkets,0.936
+APPLE.COM/BILL,-14.99,multimedia,multimedia,multimedia,0.925
+INTERMARCHE,-4133.39,supermarkets,supermarkets,supermarkets,0.93
+ICE CREAM EVENT,-23.32,restaurants,restaurants,restaurants,0.83
+WWW.GRAB.COM,-20.73,transport_means,transport_means,transport_means,0.869
+RETRAIT DAB,-220.0,atm,atm,atm,0.97
+ESCOTA,-62.84,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.953
+VITO AEROPORT,-23.73,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.855
+Pont de NDIE,-70.29,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.476
+453340140060181,-50.0,atm,atm,atm,0.939
+PMU,-19.06,betting,betting,betting,0.993
+INTERMARCHE,-22.05,supermarkets,supermarkets,supermarkets,0.944
+AB CROUSTY,-40.79,restaurants,restaurants,restaurants,0.946
+Dott bike ride,-1.08,transport_means,transport_means,transport_means,0.995
+TOTAL,-15.58,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.984
+APRR,-17.04,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.919
+INTERMARCHE,-2.85,supermarkets,supermarkets,supermarkets,0.954
+INTERMARCHE,-29.97,supermarkets,supermarkets,supermarkets,0.952
+INTERMARCHE,-5.38,supermarkets,supermarkets,supermarkets,0.936
+UBER *ONE MEMBERSHIP UBER,-5.79,transport_means,transport_means,,0.971
+PITAYA,-17.02,restaurants,restaurants,,0.476
+POKERSTARS SLS,-0.21,betting,betting,betting,0.781
+FDJ OBGF,-19.6,betting,betting,betting,0.984
+MCDONALDS 1192,-7.45,restaurants,restaurants,restaurants,0.955
+INTERMARCHE,-10.6,supermarkets,supermarkets,supermarkets,0.953
+ESCOTA,-31.91,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.951
+RATP,-4.08,transport_means,transport_means,transport_means,0.905
+AUTOROUTES DU S,-24.02,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+LA TAVERNE,-13.16,restaurants,restaurants,restaurants,0.914
+SUBWAY,-10.17,restaurants,restaurants,restaurants,0.981
+LA BANQUE POSTALE,-270.0,atm,atm,atm,0.989
+BETCLIC,-2.43,betting,betting,betting,0.988
+UBER   *ONE MEMBERSHIP,-4.82,transport_means,transport_means,transport_means,0.967
+MC DONALD,-26.28,restaurants,restaurants,restaurants,0.967
+APPLE.COM/BILL,-2.99,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-15151.28,multimedia,multimedia,multimedia,0.966
+TCL,-4.69,travel_means,travel_means,travel_means,0.964
+CARREFOUR CITY,-3.91,supermarkets,supermarkets,supermarkets,0.976
+CARREFOUR CITY,-21.61,supermarkets,supermarkets,supermarkets,0.975
+Microsoft*Store,-8.26,multimedia,multimedia,multimedia,0.958
+Disney Plus,-41533.46,multimedia,multimedia,multimedia,0.984
+LE CHATEAU D'EAU,-3.63,restaurants,restaurants,,0.681
+NETFLIX.COM,-21.69,multimedia,multimedia,multimedia,0.932
+CASH SERVICES,-20.0,atm,atm,atm,0.957
+APPLE.COM/BILL,-21.46,multimedia,multimedia,multimedia,0.946
+AMAZON EU SARL,-7.53,others_shopping,others_shopping,others_shopping,0.907
+APPLE.COM/BILL,-1.77,multimedia,multimedia,multimedia,0.962
+TOTAL,-2.61,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.984
+TOTAL,-6.04,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.975
+BURGER KING,-55.71,restaurants,restaurants,restaurants,0.915
+Disney Plus,-7.99,multimedia,multimedia,multimedia,0.967
+UBR* PENDING.UBER.COM,-3.24,transport_means,transport_means,transport_means,0.946
+UBR* PENDING.UBER.COM,-1.33,transport_means,transport_means,transport_means,0.902
+TISSEO OPEN PAY,-5.55,transport_means,transport_means,transport_means,0.939
+APPLE.COM/BILL,-1.6,multimedia,multimedia,multimedia,0.962
+Google YouTube,-0.89,multimedia,multimedia,multimedia,0.969
+WINAMAX FR,-0.87,betting,betting,betting,0.945
+UBER   *ONE MEMBERSHIP,-25.76,transport_means,transport_means,transport_means,0.927
+LA BANQUE POSTALE,-50.0,atm,atm,atm,0.985
+FDJ,-44.31,betting,betting,betting,0.992
+INTERMARCHE,-10.76,supermarkets,supermarkets,supermarkets,0.959
+APPLE.COM/BILL,-3.02,multimedia,multimedia,multimedia,0.923
+CARREFOUR MARKET,-86.89,supermarkets,supermarkets,supermarkets,0.996
+SERVICE NAVIGO,-3.0,transport_means,transport_means,transport_means,0.929
+AUTOROUTES DU S,-22.54,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+E. LECLERC,-22.21,supermarkets,supermarkets,supermarkets,0.985
+GOOGLE*GOOGLE ONE,-9.97,multimedia,multimedia,multimedia,0.991
+LIDL,-1.81,supermarkets,supermarkets,supermarkets,0.981
+CARREFOUR,-40.34,supermarkets,supermarkets,supermarkets,0.966
+LIGUE 1+,-7.99,multimedia,multimedia,multimedia,0.895
+MICROSOFT*SUBSCRIPTION,-15.49,multimedia,multimedia,multimedia,0.913
+CARREFOUR CITY,-8.65,supermarkets,supermarkets,supermarkets,0.976
+SA   COOP ATLANTIQUE 3,-2.0,tolls_gas_stations,supermarkets,supermarkets,0.788
+APPLE.COM/BILL,-0.55,multimedia,multimedia,multimedia,0.941
+APPLE.COM/BILL,-5.07,multimedia,multimedia,multimedia,0.963
+MONOP4801,-0.07,supermarkets,supermarkets,supermarkets,0.89
+CENTRE LECLERC,-22.78,supermarkets,supermarkets,supermarkets,0.938
+LA FONTAINE,-5.81,restaurants,restaurants,restaurants,0.931
+Google One,-3.06,multimedia,multimedia,multimedia,0.959
+PAYPAL *ITUNESAPPST APPLE,-16.46,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+MC DONALD'S,-9.96,restaurants,restaurants,restaurants,0.977
+CARREFOUR CONTACT,-19.9,supermarkets,supermarkets,supermarkets,0.939
+WL*GOOGLE,-13495.78,multimedia,multimedia,multimedia,0.994
+PROXI,-8.93,supermarkets,supermarkets,supermarkets,0.926
+COOLTRA,-22.86,transport_means,transport_means,transport_means,0.822
+MC DO,-11.05,restaurants,restaurants,,0.975
+Google One,-3.09,multimedia,multimedia,multimedia,0.974
+CARREFOUR MARKET,-60.85,supermarkets,supermarkets,supermarkets,0.996
+BURGER KING,-42799.59,restaurants,restaurants,restaurants,0.959
+CARREFOUR CITY,-6.36,supermarkets,supermarkets,supermarkets,0.967
+Temu.com,-40.07,others_shopping,others_shopping,others_shopping,0.849
+INTERMARCHE,-16.74,supermarkets,supermarkets,supermarkets,0.952
+AUTOROUTES DU S,-0.11,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.855
+BURGER KING,-11.2,restaurants,restaurants,restaurants,0.932
+MONOP4801,-2.1,supermarkets,supermarkets,supermarkets,0.909
+RETRAIT DAB,-120.0,atm,atm,atm,0.967
+QUICK,-37.39,restaurants,restaurants,restaurants,0.967
+GRDE PHARMACIE,-1.69,pharmacies,pharmacies,,0.989
+MC DONALD,-47.39,restaurants,restaurants,restaurants,0.968
+PHARMACIE MAIRIE,-60.55,pharmacies,pharmacies,,0.953
+TOTAL,-19.28,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.971
+APPLE.COM/BILL,-2.84,multimedia,multimedia,multimedia,0.963
+AUCHAN SUPERMAR,-13.08,supermarkets,supermarkets,supermarkets,0.965
+OASA Athens,-5.99,transport_means,restaurants,,0.364
+CARREFOUR CITY,-39.0,supermarkets,supermarkets,supermarkets,0.967
+INTERMARCHE,-4.58,supermarkets,supermarkets,supermarkets,0.953
+WINAMAX FR,-11.47,betting,betting,betting,0.956
+STATION AVIA,-29.46,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.97
+WINAMAX FR,-10.0,betting,betting,betting,0.901
+INTERMARCHE,-23.52,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-18.41,supermarkets,supermarkets,supermarkets,0.975
+FRANPRIX,-18.0,supermarkets,supermarkets,supermarkets,0.948
+ESCOTA,-84.27,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.974
+CARREFOUR MARKET,-50.09,supermarkets,supermarkets,supermarkets,0.997
+INTERMARCHE,-863.87,supermarkets,supermarkets,supermarkets,0.933
+FRANPRIX,-39.21,supermarkets,supermarkets,supermarkets,0.947
+AUCHAN 1131M,-16.61,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-7.1,multimedia,multimedia,multimedia,0.945
+INTERMARCHE MASC,-43.2,supermarkets,supermarkets,supermarkets,0.931
+CASH SERVICES,-30.0,atm,atm,atm,0.96
+Carte Ticket Restaurant,-13.85,restaurants,restaurants,restaurants,0.956
+AUCHAN SUPERMAR,-24.75,supermarkets,supermarkets,supermarkets,0.965
+SERVICE NAVIGO,-6.46,transport_means,transport_means,transport_means,0.962
+SUBWAY,-4.63,restaurants,restaurants,restaurants,0.979
+BETCLIC,-13.46,betting,betting,betting,0.99
+INTERMARCHE,-5.69,supermarkets,supermarkets,supermarkets,0.936
+MC DONALD S,-14.87,restaurants,restaurants,restaurants,0.978
+WINAMAX FR,-129.91,betting,betting,betting,0.922
+UBR* PENDING.UBER.COM,-5.91,transport_means,transport_means,transport_means,0.939
+Voi FR,-2.99,transport_means,transport_means,transport_means,0.958
+FEUILLETTE,-4.84,restaurants,restaurants,restaurants,0.674
+APPLE.COM/BILL,-7.85,multimedia,multimedia,multimedia,0.964
+AUTOROUTES DU S,-79.17,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.985
+MONOPRIX,-14.55,supermarkets,supermarkets,supermarkets,0.958
+APPLE.COM/BILL,-5.72,multimedia,multimedia,multimedia,0.899
+UBER   *ONE MEMBERSHIP,-1.17,transport_means,transport_means,transport_means,0.936
+TCL,-93.72,travel_means,travel_means,travel_means,0.981
+APPLE.COM/BILL,-18.48,multimedia,multimedia,multimedia,0.943
+MC DONALD'S,-32.37,restaurants,restaurants,restaurants,0.979
+TCL,-12.63,travel_means,travel_means,travel_means,0.942
+PAYPAL *ITUNESAPPST APPLE,-1.18,multimedia,multimedia,multimedia,0.937
+MICROSOFT*SUBSCRIPTION,-1.97,multimedia,multimedia,multimedia,0.947
+APPLE.COM/BILL,-1.8,multimedia,multimedia,multimedia,0.962
+GRAND FRAIS,-4.83,supermarkets,supermarkets,supermarkets,0.982
+G7,-5.99,transport_means,travel_means,supermarkets,0.228
+mixfind.com,-10.0,betting,betting,,0.601
+SERVICE NAVIGO,-13.36,transport_means,transport_means,transport_means,0.961
+MONOPRIX,-9.72,supermarkets,supermarkets,supermarkets,0.942
+453399199060230,-50.0,atm,atm,atm,0.939
+TEMU.COM,-16.63,others_shopping,others_shopping,others_shopping,0.685
+SAS  SUPER U,-2.91,supermarkets,supermarkets,supermarkets,0.985
+ESCOTA,-6.53,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.946
+CARREFOURMARKET,-38.93,supermarkets,supermarkets,supermarkets,0.943
+BUFFALO GRILL,-39.48,restaurants,restaurants,restaurants,0.948
+INTERMARCHE QUIRIGUA,-164.0,supermarkets,supermarkets,supermarkets,0.478
+SADECO,-1.01,supermarkets,supermarkets,supermarkets,0.751
+SODEXO WEB,-11.72,restaurants,restaurants,restaurants,0.945
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+WL*GOOGLE,-3.12,multimedia,multimedia,multimedia,0.992
+AUCHAN SUPERMAR,-4.68,supermarkets,supermarkets,supermarkets,0.97
+VIRAGE,-76.88,restaurants,restaurants,restaurants,0.951
+FRANPRIX,-2.24,supermarkets,supermarkets,supermarkets,0.965
+NETFLIX.COM,-12.85,others_shopping,multimedia,multimedia,0.949
+FDJ OBGF,-2.12,betting,betting,betting,0.985
+MAC DONALD'S,-19.18,restaurants,restaurants,restaurants,0.979
+MC DONALD S,-14.06,restaurants,restaurants,restaurants,0.987
+AUTOROUTES DU S,-1.96,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.994
+AUCHAN SUPERMAR,-5.41,supermarkets,supermarkets,supermarkets,0.967
+AUCHAN SUPERMAR,-21.97,others_shopping,supermarkets,supermarkets,0.966
+APPLE.COM/BILL,-9.89,multimedia,multimedia,multimedia,0.962
+MC DONALD S  SC,-30.8,restaurants,restaurants,restaurants,0.968
+TBM-VENTE LIGNE,-43.73,travel_means,travel_means,travel_means,0.921
+COIFFURE,-6.73,hairdresser,hairdresser,hairdresser,0.976
+APPLE.COM/BILL,-51402.69,multimedia,multimedia,multimedia,0.965
+SPAR,-1.85,supermarkets,supermarkets,supermarkets,0.898
+LECLERC,-14.34,supermarkets,supermarkets,supermarkets,0.975
+BURGER KING,-6.87,restaurants,restaurants,restaurants,0.921
+Disney Plus,-11.8,multimedia,multimedia,multimedia,0.944
+PETRO BELMONT,-22.13,tolls_gas_stations,tolls_gas_stations,,0.566
+CARREFOUR,-96.74,supermarkets,supermarkets,supermarkets,0.961
+453399199060868,-60.0,atm,atm,atm,0.94
+SNCF VOYAGEURS,-3.64,travel_means,travel_means,travel_means,0.943
+STATION AVIA,-5.82,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+SODEXO WEB,-11.42,supermarkets,restaurants,restaurants,0.864
+MAC DONALD'S,-13.24,restaurants,restaurants,restaurants,0.979
+AREAS TOULOUSE,-72414.53,restaurants,restaurants,restaurants,0.937
+SA   COOP ATLANTIQUE 3,-45.52,supermarkets,supermarkets,supermarkets,0.809
+CASINO SHOP,-13.45,supermarkets,supermarkets,supermarkets,0.92
+EASYJET DNATA IN FLIGHT C,-47.6,travel_means,transport_means,,0.602
+MONOPRIX,-94.23,supermarkets,supermarkets,supermarkets,0.948
+APPLE.COM/BILL,-6.05,multimedia,multimedia,multimedia,0.907
+Carte Ticket Restaurant,-26.15,restaurants,restaurants,restaurants,0.958
+TOTAL,-3.54,transport_means,tolls_gas_stations,tolls_gas_stations,0.984
+UBR* PENDING.UBER.COM,-12.15,transport_means,transport_means,transport_means,0.88
+CASH SERVICES,-10.0,transport_means,atm,atm,0.953
+CARREFOUR MARKET,-12.5,supermarkets,supermarkets,supermarkets,0.997
+HEAT,-26.46,restaurants,restaurants,restaurants,0.742
+CARREFOUR CITY,-2.98,supermarkets,supermarkets,supermarkets,0.967
+CARREFOUR CITY,-9.41,supermarkets,supermarkets,supermarkets,0.967
+Google One,-3.7,multimedia,multimedia,multimedia,0.959
+INTERMARCHE,-1.97,supermarkets,supermarkets,supermarkets,0.954
+BlaBlaCar Carpool,-3.24,transport_means,transport_means,transport_means,0.969
+PHARMA CAPUCINS,-5.24,pharmacies,pharmacies,,0.915
+BARBER COMPANY,-15.8,hairdresser,hairdresser,hairdresser,0.856
+FRANPRIX,-7.16,supermarkets,supermarkets,supermarkets,0.957
+APPLE.COM/BILL,-3.75,multimedia,multimedia,multimedia,0.944
+GD REIMS MOBILI,-1.49,transport_means,transport_means,transport_means,0.79
+CARREFOURMARKET,-20.34,supermarkets,supermarkets,supermarkets,0.944
+UBER   *ONE MEMBERSHIP,-8.82,transport_means,transport_means,transport_means,0.911
+MCDONALD'S,-2.93,restaurants,restaurants,restaurants,0.952
+CARREFOUR,-15.75,supermarkets,supermarkets,supermarkets,0.962
+UBR* PENDING.UBER.COM,-10.61,transport_means,transport_means,transport_means,0.881
+FRANPRIX,-1.71,supermarkets,supermarkets,supermarkets,0.959
+INTERMARCHE CANTIDIS,-20.02,supermarkets,supermarkets,supermarkets,0.982
+UBER   *ONE MEMBERSHIP,-6.37,transport_means,transport_means,transport_means,0.907
+Voi FR,-0.48,transport_means,transport_means,transport_means,0.954
+Netflix.com,-3.42,multimedia,multimedia,multimedia,0.95
+AMAZON EU SARL,-36.97,others_shopping,others_shopping,others_shopping,0.959
+AOR017020MCDO1,-51.15,restaurants,restaurants,restaurants,0.932
+ESSO PERCHE,-20.66,tolls_gas_stations,tolls_gas_stations,,0.849
+BlaBlaCar Carpool,-2.72,transport_means,transport_means,transport_means,0.897
+FRANPRIX,-5.35,supermarkets,supermarkets,supermarkets,0.958
+APPLE.COM/BILL,-7.16,multimedia,multimedia,multimedia,0.964
+CARREFOUR CITY,-11.86,supermarkets,supermarkets,supermarkets,0.976
+MAC DONALD S,-6.11,restaurants,restaurants,restaurants,0.979
+UBR* PENDING.UBER.COM,-1.16,transport_means,transport_means,transport_means,0.939
+APPLE.COM/BILL,-23.19,multimedia,multimedia,multimedia,0.965
+LA BANQUE POSTALE,-40.0,transport_means,atm,atm,0.985
+INTERMARCHE MAG,-41.3,supermarkets,supermarkets,supermarkets,0.933
+APPLE.COM/BILL,-4.89,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-3.86,multimedia,multimedia,multimedia,0.963
+RATP,-2.54,transport_means,transport_means,transport_means,0.953
+NETFLIX.COM,-7.99,multimedia,multimedia,multimedia,0.952
+MCDONALD'S,-13.71,restaurants,restaurants,restaurants,0.932
+EURESTG733,-6.32,restaurants,restaurants,restaurants,0.934
+RATP,-14.84,transport_means,transport_means,transport_means,0.941
+APPLE.COM/BILL,-14.77,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.945
+FDJ OBGF,-5.43,betting,betting,betting,0.983
+APPLE.COM/BILL,-9.93,betting,multimedia,multimedia,0.942
+APPLE.COM/BILL,-10.12,multimedia,multimedia,multimedia,0.964
+APPLE.COM/BILL,-11.61,multimedia,multimedia,multimedia,0.962
+APPLE.COM/BILL,-5.98,multimedia,multimedia,multimedia,0.945
+MDX Lab,-9.23,betting,restaurants,,0.456
+Disney Plus,-12.13,multimedia,multimedia,multimedia,0.968
+APPLE.COM/BILL,-1.88,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-10.69,multimedia,multimedia,multimedia,0.945
+UBR* PENDING.UBER.COM,-11.28,transport_means,transport_means,transport_means,0.939
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.964
+AUTOROUTES DU S,-6.99,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.996
+APPLE.COM/BILL,-0.05,multimedia,multimedia,multimedia,0.961
+SOFHYPER,-12.87,supermarkets,supermarkets,supermarkets,0.894
+PHARMACIE,-22.92,pharmacies,pharmacies,pharmacies,0.996
+CARREFOUR MARKET,-70.24,supermarkets,supermarkets,supermarkets,0.996
+CARREFOUR EXPRES,-3.45,supermarkets,supermarkets,supermarkets,0.97
+Betclic,-18.88,betting,betting,betting,0.987
+UBR* PENDING.UBER.COM,-4.65,transport_means,transport_means,transport_means,0.94
+RD ANGERS IRIGO,-4.96,transport_means,transport_means,transport_means,0.946
+APPLE.COM/BILL,-3.02,multimedia,multimedia,multimedia,0.963
+V AND B,-18.77,supermarkets,supermarkets,supermarkets,0.686
+MONOPRIX,-3.28,supermarkets,supermarkets,supermarkets,0.942
+CARREFOUR,-23.45,supermarkets,supermarkets,supermarkets,0.961
+FDJ OBGF,-42.0,multimedia,betting,betting,0.976
+MC DONALD S  SC,-13.98,restaurants,restaurants,restaurants,0.917
+DIAGONAL,-8.05,supermarkets,supermarkets,supermarkets,0.681
+SANEF,-20.0,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.853
+MCDONALD'S,-7767.8,restaurants,restaurants,restaurants,0.973
+CASH SERVICES,-100.0,atm,atm,atm,0.967
+PAYPAL *ITUNESAPPST APPLE,-1.8,multimedia,multimedia,multimedia,0.964
+CARREFOUR EXPRES,-37.03,supermarkets,supermarkets,supermarkets,0.965
+COCCIMARKET,-46.92,supermarkets,supermarkets,supermarkets,0.984
+APPLE.COM/BILL,-10.91,multimedia,multimedia,multimedia,0.962
+FIVE GUYS,-10.23,restaurants,restaurants,restaurants,0.977
+SPAR,-5.19,restaurants,supermarkets,supermarkets,0.881
+Netflix.com,-9.47,multimedia,multimedia,multimedia,0.952
+Google One,-46.35,multimedia,multimedia,multimedia,0.967
+INTERMARCHE QUIRIGUA,-18.06,supermarkets,supermarkets,supermarkets,0.895
+Lidl sagt Danke,-5.49,supermarkets,supermarkets,supermarkets,0.795
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+INTERMARCHE,-3.69,supermarkets,supermarkets,supermarkets,0.954
+INTERMARCHE,-5.23,supermarkets,supermarkets,supermarkets,0.936
+CCAL CENTRE DEUX,-290.0,atm,restaurants,,0.276
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+CARREFOURMARKET,-2.46,supermarkets,supermarkets,supermarkets,0.789
+SANEF AUTOROUTE,-10.2,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.996
+MONOPRIX,-0.99,supermarkets,supermarkets,supermarkets,0.942
+UBER   *ONE MEMBERSHIP,-3.67,transport_means,transport_means,transport_means,0.933
+BIRD* CAUTION,-2.85,transport_means,transport_means,transport_means,0.741
+LIDL,-9.49,supermarkets,supermarkets,supermarkets,0.98
+LIDL,-3.15,supermarkets,supermarkets,supermarkets,0.978
+UBR* PENDING.UBER.COM,-7.82,transport_means,transport_means,transport_means,0.941
+MONOPRIX,-18.08,supermarkets,supermarkets,supermarkets,0.958
+SUPER U,-16.2,supermarkets,supermarkets,supermarkets,0.961
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.945
+MCDONALD'S MARIN,-26.61,restaurants,restaurants,,0.969
+PAYPAL *PMNTSBVEATS,-11.03,restaurants,restaurants,restaurants,0.991
+SODEXO SANTE,-16.85,restaurants,restaurants,,0.849
+UBR* PENDING.UBER.COM,-10.85,transport_means,transport_means,transport_means,0.881
+CITY,-5.48,supermarkets,supermarkets,supermarkets,0.726
+APPLE.COM/BILL,-10.17,multimedia,multimedia,multimedia,0.987
+AUCHAN SUPERMAR,-6.48,supermarkets,supermarkets,supermarkets,0.969
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+CARREFOUR CITY,-7.55,supermarkets,supermarkets,supermarkets,0.87
+O'TACOS,-16.27,restaurants,restaurants,restaurants,0.964
+BURGER KING,-16.92,restaurants,restaurants,restaurants,0.948
+GRAND FRAIS,-12.88,supermarkets,supermarkets,supermarkets,0.988
+CENTRE LECLERC,-9.9,supermarkets,supermarkets,supermarkets,0.945
+CARREFOUR CITY,-31.88,supermarkets,supermarkets,supermarkets,0.975
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.962
+MAC DONALD'S,-15.69,restaurants,restaurants,restaurants,0.979
+38721000,-250.0,atm,atm,atm,0.949
+LW*SNCF CONNECT,-42.99,transport_means,travel_means,travel_means,0.834
+RETRAIT DAB,-180.0,atm,atm,atm,0.969
+LA BANQUE POSTALE,-20.0,atm,atm,atm,0.983
+CHRISTOPHE CREVE,-18.85,restaurants,restaurants,restaurants,0.962
+APPLE.COM/BILL,-13.13,multimedia,multimedia,multimedia,0.964
+BURGER KING,-19.73,restaurants,restaurants,restaurants,0.948
+APPLE.COM/BILL,-11.68,multimedia,multimedia,multimedia,0.989
+Google One,-18.18,betting,multimedia,multimedia,0.964
+FDJ OBGF,-170.99,betting,betting,betting,0.98
+APPLE.COM/BILL,-10.05,multimedia,multimedia,multimedia,0.964
+APPLE.COM/BILL,-17.04,multimedia,multimedia,multimedia,0.965
+UBER   *TRIP,-5.99,transport_means,transport_means,transport_means,0.913
+APPLE.COM/BILL,-3.59,multimedia,multimedia,multimedia,0.944
+APPLE.COM/BILL,-0.32,multimedia,multimedia,multimedia,0.961
+MCDONALD'S,-29.8,restaurants,restaurants,restaurants,0.906
+Google One,-6.51,multimedia,multimedia,multimedia,0.976
+BURGER S,-7.26,restaurants,restaurants,restaurants,0.974
+APPLE.COM/BILL,-0.4,multimedia,multimedia,multimedia,0.961
+APPLE.COM/BILL,-7.22,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.964
+LECLERC,-2.89,supermarkets,supermarkets,supermarkets,0.977
+FRANPRIX,-0.23,supermarkets,supermarkets,supermarkets,0.951
+APPLE.COM/BILL,-10.54,multimedia,multimedia,multimedia,0.964
+APPLE.COM/BILL,-3.76,multimedia,multimedia,multimedia,0.963
+MONOPRIX,-80.9,supermarkets,supermarkets,supermarkets,0.941
+Google One,-8.09,multimedia,multimedia,multimedia,0.976
+PAYPAL *ITUNESAPPST APPLE,-26.13,multimedia,multimedia,multimedia,0.942
+AMAZON EU SARL,-21.34,others_shopping,others_shopping,others_shopping,0.956
+MONOP4801,-1.84,supermarkets,supermarkets,supermarkets,0.893
+CARREFOUR CITY,-5.56,supermarkets,supermarkets,supermarkets,0.976
+IRIGO,-6.88,transport_means,transport_means,,0.922
+INTERMARCHE,-9.76,supermarkets,supermarkets,supermarkets,0.936
+PARKINGS MONACO,-22.38,transport_means,transport_means,,0.596
+Dominos France,-8.55,restaurants,restaurants,restaurants,0.856
+MONOPRIX,-14.76,supermarkets,supermarkets,supermarkets,0.942
+INTERMARCHE,-3813.67,supermarkets,supermarkets,supermarkets,0.937
+TISSEO OPEN PAY,-12.01,transport_means,transport_means,transport_means,0.933
+SERVICE NAVIGO,-2.34,transport_means,transport_means,transport_means,0.931
+E.LECLERC WEB,-1.88,supermarkets,supermarkets,supermarkets,0.97
+BARBER SHOP,-11.43,hairdresser,hairdresser,hairdresser,0.966
+Disney Plus,-7.81,multimedia,multimedia,multimedia,0.947
+UBER *LIME HELP.UBER.COM,-5.99,transport_means,transport_means,transport_means,0.97
+MONOPRIX,-51.21,supermarkets,supermarkets,supermarkets,0.948
+CARREFOUR CITY,-10.01,supermarkets,supermarkets,supermarkets,0.971
+INTERMARCHE,-9.25,supermarkets,supermarkets,supermarkets,0.953
+CARREFOURMARKET,-8.56,supermarkets,supermarkets,supermarkets,0.945
+CARREFOUR CITY,-51.36,supermarkets,supermarkets,supermarkets,0.966
+HUIT A HUIT,-2.76,supermarkets,supermarkets,supermarkets,0.932
+LA SOCIETE GENERALE,-80.0,atm,atm,atm,0.985
+INTERMARCHE,-8.04,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-15.52,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-27.43,multimedia,multimedia,multimedia,0.947
+FEUILLETTE,-25.48,restaurants,restaurants,restaurants,0.723
+CARREFOURMARKET,-20.23,supermarkets,supermarkets,supermarkets,0.944
+E. LECLERC,-4.89,supermarkets,supermarkets,supermarkets,0.984
+UBR* PENDING.UBER.COM,-14.72,transport_means,transport_means,transport_means,0.933
+MONOPRIX,-22.22,supermarkets,supermarkets,supermarkets,0.942
+UBR* PENDING.UBER.COM,-2.88,transport_means,transport_means,transport_means,0.946
+CARREFOUR CONTACT,-15.14,supermarkets,supermarkets,supermarkets,0.939
+MC DONALD S,-4.01,restaurants,restaurants,restaurants,0.958
+PICARD SURGELES,-7.6,supermarkets,supermarkets,supermarkets,0.955
+APPLE.COM/BILL,-3.23,multimedia,multimedia,multimedia,0.96
+CARREFOUR MARKET,-9.64,supermarkets,supermarkets,supermarkets,0.997
+DISNEY PLUS,-2.32,multimedia,multimedia,multimedia,0.942
+APPLE.COM/BILL,-3.2,multimedia,multimedia,multimedia,0.944
+INTERMARCHE,-20.74,supermarkets,supermarkets,supermarkets,0.953
+CARREFOUR CITY,-40.49,supermarkets,supermarkets,supermarkets,0.975
+GRAND FRAIS,-11.82,supermarkets,supermarkets,supermarkets,0.987
+SPAR,-7.82,supermarkets,supermarkets,supermarkets,0.883
+AUCHAN SUPERMAR,-6.28,supermarkets,supermarkets,supermarkets,0.967
+CARREFOUR EXPRES,-7.79,supermarkets,supermarkets,supermarkets,0.971
+CARREFOUR MARKET,-11.65,supermarkets,supermarkets,supermarkets,0.997
+INTERMARCHE,-5187.32,supermarkets,supermarkets,supermarkets,0.93
+PHARMACIE,-68.71,pharmacies,pharmacies,pharmacies,0.995
+MC DONALD'S,-2.94,restaurants,restaurants,restaurants,0.975
+carrefour market,-10.98,supermarkets,supermarkets,supermarkets,0.997
+CARREFOUR,-114.54,supermarkets,supermarkets,supermarkets,0.961
+MONOPRIX,-47.39,supermarkets,supermarkets,supermarkets,0.957
+APPLE.COM/BILL,-5.81,multimedia,multimedia,multimedia,0.987
+MONOPRIX,-1.35,supermarkets,supermarkets,supermarkets,0.942
+LA BANQUE POSTALE,-20.0,atm,atm,atm,0.983
+MONOPRIX,-4.23,supermarkets,supermarkets,supermarkets,0.958
+CARREFOUR MARKET,-0.8,supermarkets,supermarkets,supermarkets,0.997
+CARREFOUR MARKET,-14.08,supermarkets,supermarkets,supermarkets,0.997
+YEGO* RIDE 9 MIN,-1.63,transport_means,transport_means,transport_means,0.966
+INTERMARCHE,-0.67,restaurants,supermarkets,supermarkets,0.954
+LA BANQUE POSTALE,-90.0,atm,atm,atm,0.987
+KEOLIS BESANCON,-2.3,transport_means,transport_means,,0.782
+INTERMARCHE,-21.94,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR,-13.39,supermarkets,supermarkets,supermarkets,0.972
+POULETOS,-14.88,restaurants,restaurants,restaurants,0.973
+CARREFOUR CITY,-67.51,supermarkets,supermarkets,supermarkets,0.974
+AUCHAN SUPERMAR,-7.98,supermarkets,supermarkets,supermarkets,0.968
+SNCF VOYAGEURS,-13.63,travel_means,travel_means,travel_means,0.882
+APPLE.COM/BILL,-16.29,multimedia,multimedia,multimedia,0.962
+FDJ OBGF,-10.0,betting,betting,betting,0.974
+MC DONALD S,-20.42,restaurants,restaurants,restaurants,0.973
+LS SEPT LIEUX,-0.33,restaurants,restaurants,restaurants,0.795
+WL*GOOGLE,-17.16,multimedia,multimedia,multimedia,0.995
+Dott pass,-5.99,transport_means,transport_means,transport_means,0.973
+PETIT CASINO,-8.05,supermarkets,supermarkets,supermarkets,0.971
+Betclic,-10.0,betting,betting,betting,0.99
+APPLE.COM/BILL,-7.39,multimedia,multimedia,multimedia,0.899
+SERVICE NAVIGO,-12.66,transport_means,transport_means,transport_means,0.948
+MONOPRIX,-1.38,supermarkets,supermarkets,supermarkets,0.959
+PRET A MANGER,-49.92,restaurants,restaurants,restaurants,0.875
+APPLE.COM/BILL,-18.16,multimedia,multimedia,multimedia,0.965
+MC DONALD'S,-0.75,restaurants,restaurants,restaurants,0.973
+LIGUE 1+,-3.36,multimedia,multimedia,multimedia,0.793
+APPLE.COM/BILL,-3.24,multimedia,multimedia,multimedia,0.963
+SNCF-VOYAGEURS,-2.06,travel_means,travel_means,travel_means,0.928
+FDJ,-19.94,betting,betting,betting,0.994
+GOOGLE *Summer Wallpap,-7.26,multimedia,multimedia,multimedia,0.929
+Google YouTube,-6.02,multimedia,multimedia,multimedia,0.832
+FRANPRIX,-23.55,supermarkets,supermarkets,supermarkets,0.955
+PETRO OUEST,-15.2,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.943
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+FRANPRIX,-68.38,supermarkets,supermarkets,supermarkets,0.953
+UBR* PENDING.UBER.COM,-3.76,transport_means,transport_means,transport_means,0.941
+UBER   *ONE MEMBERSHIP,-6.25,transport_means,transport_means,transport_means,0.932
+CASH SERVICES,-50.0,atm,atm,atm,0.963
+INTERMARCHE,-966.86,supermarkets,supermarkets,supermarkets,0.933
+LA BANQUE POSTALE,-70.0,atm,atm,atm,0.986
+MAMP Mobilites,-82.66,travel_means,travel_means,travel_means,0.785
+CLUNYBAM,-10.61,supermarkets,supermarkets,supermarkets,0.612
+INTERMARCHE,-0.5,supermarkets,supermarkets,supermarkets,0.954
+APPLE.COM/BILL,-0.6,multimedia,multimedia,multimedia,0.962
+CARREFOUR CITY,-6.57,supermarkets,supermarkets,supermarkets,0.971
+INTERMARCHE,-11.1,supermarkets,supermarkets,supermarkets,0.936
+LIDL,-9.42,supermarkets,supermarkets,supermarkets,0.979
+INTERMARCHE,-30.94,supermarkets,supermarkets,supermarkets,0.936
+APPLE.COM/BILL,-6.31,multimedia,multimedia,multimedia,0.899
+RETRAIT DAB,-30.0,atm,atm,atm,0.96
+RETRAIT DAB,-170.0,atm,atm,atm,0.969
+INTERMARCHE,-0.96,supermarkets,supermarkets,supermarkets,0.954
+APPLE.COM/BILL,-9.57,multimedia,multimedia,multimedia,0.964
+BURGER KING,-43.89,restaurants,restaurants,restaurants,0.939
+FDJ,-43.59,betting,betting,betting,0.994
+CARREFOURMARKET,-9.65,supermarkets,supermarkets,supermarkets,0.957
+APPLE.COM/BILL,-18.35,multimedia,multimedia,multimedia,0.92
+UBER   *ONE MEMBERSHIP,-1.88,transport_means,transport_means,transport_means,0.915
+CARREFOUR CONTACT,-14.45,supermarkets,supermarkets,supermarkets,0.938
+MC DONALD'S,-15.38,restaurants,restaurants,restaurants,0.981
+LA BANQUE POSTALE,-100.0,atm,atm,atm,0.987
+CARREFOUR CITY,-45.61,supermarkets,supermarkets,supermarkets,0.975
+Swile,-8.42,restaurants,restaurants,restaurants,0.927
+APPLE.COM/BILL,-2.52,multimedia,multimedia,multimedia,0.963
+CARREFOUR MARKET,-26.38,supermarkets,supermarkets,supermarkets,0.997
+CARREFOUR,-16.11,supermarkets,supermarkets,supermarkets,0.962
+WINAMAX FR,-7.55,betting,betting,betting,0.955
+SQ *NOIR COFFEE SHOP,-4.64,restaurants,restaurants,,0.538
+Voi FR,-1.83,transport_means,transport_means,transport_means,0.931
+CARREFOUR MARKET,-5.97,supermarkets,supermarkets,supermarkets,0.997
+MC DONALD S,-20.78,restaurants,restaurants,restaurants,0.978
+FRANCK PROVOST,-30.0,hairdresser,hairdresser,hairdresser,0.964
+MONOPRIX,-8.86,supermarkets,supermarkets,supermarkets,0.942
+E.LECLERC WEB,-24.86,supermarkets,supermarkets,supermarkets,0.972
+STATION BD DE L,-34.15,supermarkets,tolls_gas_stations,,0.764
+FDJ,-58.81,betting,betting,betting,0.992
+MAC DONALD'S,-7.63,restaurants,restaurants,restaurants,0.978
+453399199067016,-40.0,atm,atm,atm,0.937
+BURGER KING,-5.55,restaurants,restaurants,restaurants,0.944
+CARREFOUR CONTACT,-27.82,supermarkets,supermarkets,supermarkets,0.906
+APPLE.COM/BILL,-10.02,multimedia,multimedia,multimedia,0.964
+FP LOURMEL,-3.98,others_shopping,supermarkets,,0.317
+CARREFOURMARKET,-29.58,supermarkets,supermarkets,supermarkets,0.944
+MONOPRIX,-12.84,supermarkets,supermarkets,supermarkets,0.958
+RETRAIT DAB,-60.0,atm,atm,atm,0.963
+UBR* PENDING.UBER.COM,-5.99,transport_means,transport_means,transport_means,0.943
+CARREFOUR,-12.83,supermarkets,supermarkets,supermarkets,0.962
+RETRAIT DAB,-1810.0,atm,atm,atm,0.978
+CARREFOUR CITY,-6.63,supermarkets,supermarkets,supermarkets,0.967
+FRANCK PROVOST,-89.79,hairdresser,hairdresser,hairdresser,0.981
+STATION VITO,-4.17,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+CARREFOUR AUTEUI,-11.04,supermarkets,supermarkets,,0.914
+GOLABKAN ESSENCE,-20.23,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.817
+CARREFOUR EXPRES,-4.74,supermarkets,supermarkets,supermarkets,0.972
+RETRAIT DAB,-0.0,atm,atm,atm,0.932
+CARREFOUR CITY,-12.12,supermarkets,supermarkets,supermarkets,0.976
+PAYPAL *PMNTSBVEATS,-13.46,restaurants,restaurants,restaurants,0.991
+INTERMARCHE PAULDY,-16.73,supermarkets,supermarkets,supermarkets,0.931
+QUICK,-7.01,restaurants,restaurants,restaurants,0.95
+CARREFOURMARKET,-4.95,supermarkets,supermarkets,supermarkets,0.959
+TRESO CONTROLE AUTOMATISE,-2.2,transport_means,transport_means,transport_means,0.932
+PHARMACIE DU SOLEIL,-13.97,pharmacies,pharmacies,,0.987
+APPLE.COM/BILL,-11.79,multimedia,multimedia,multimedia,0.964
+WINAMAX FR,-10.0,betting,betting,betting,0.933
+INTERMARCHE,-7.79,supermarkets,supermarkets,supermarkets,0.953
+INTERMARCHE,-26.61,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR MARKET,-36.79,supermarkets,supermarkets,supermarkets,0.997
+CARREFOUR CHALON,-5.47,supermarkets,supermarkets,supermarkets,0.953
+INTERMARCHE PAKAMA,-7.62,supermarkets,supermarkets,supermarkets,0.938
+CARREFOUR AUTEUI,-7.94,supermarkets,supermarkets,,0.908
+TCL,-86.93,travel_means,travel_means,travel_means,0.979
+FRANPRIX,-21.67,supermarkets,supermarkets,supermarkets,0.948
+L'ESCALE,-4.9,restaurants,restaurants,restaurants,0.875
+Trainline SAS,-1.81,travel_means,travel_means,travel_means,0.65
+G20 GRENIER STLAZARE,-11.88,supermarkets,supermarkets,supermarkets,0.828
+Google One,-6.34,multimedia,multimedia,multimedia,0.975
+MONOPRIX,-23.95,supermarkets,supermarkets,supermarkets,0.942
+MICROSOFT*SUBSCRIPTION,-13.94,others_shopping,multimedia,multimedia,0.913
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+APPLE.COM/BILL,-4.9,multimedia,multimedia,multimedia,0.899
+APPLE.COM/BILL,-0.52,multimedia,multimedia,multimedia,0.962
+APPLE.COM/BILL,-3.08,multimedia,multimedia,multimedia,0.963
+BETCLIC,-5.91,betting,betting,betting,0.989
+PAYPAL *ITUNESAPPST APPLE,-0.73,multimedia,multimedia,multimedia,0.963
+ILEVIA DAT METRO,-36.34,transport_means,transport_means,transport_means,0.972
+APPLE.COM/BILL,-21.02,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-6.51,multimedia,multimedia,multimedia,0.92
+SNCF-VOYAGEURS,-8.8,travel_means,travel_means,travel_means,0.93
+aliexpress,-35.49,others_shopping,others_shopping,others_shopping,0.827
+PAYPAL *ITUNESAPPST APPLE,-3.79,multimedia,multimedia,multimedia,0.964
+SNCF-VOYAGEURS,-5.25,travel_means,travel_means,travel_means,0.929
+AUCHAN SUPERMAR,-2.99,supermarkets,supermarkets,supermarkets,0.969
+TXIK TXAK,-8.05,transport_means,transport_means,transport_means,0.924
+Betclic,-5.13,betting,betting,betting,0.989
+AMAZON EU SARL,-136.24,others_shopping,others_shopping,others_shopping,0.939
+APPLE.COM/BILL,-6.67,multimedia,multimedia,multimedia,0.961
+MAC DONALD'S,-10.85,restaurants,restaurants,restaurants,0.979
+RETRAIT DAB,-70.0,atm,atm,atm,0.964
+AUTOROUTES DU S,-4.77,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+PHARMACIE SECRET,-7.53,pharmacies,pharmacies,,0.972
+FEUILLETTE,-20.9,restaurants,restaurants,restaurants,0.777
+CARREFOUR,-5.09,supermarkets,supermarkets,supermarkets,0.962
+COCCI MARKET,-12.83,supermarkets,supermarkets,supermarkets,0.991
+FRANCK PROVOST,-15.0,hairdresser,hairdresser,hairdresser,0.94
+PHARMACIE DES AR,-975.77,pharmacies,pharmacies,,0.927
+BURGER S,-31.68,restaurants,restaurants,restaurants,0.976
+VITO BOSREDON,-1800.93,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.766
+SERVICE NAVIGO,-2.48,transport_means,transport_means,transport_means,0.966
+MONOPRIX,-10.82,supermarkets,supermarkets,supermarkets,0.958
+MONOPRIX,-28.11,supermarkets,supermarkets,supermarkets,0.949
+CARREFOUR CITY,-14.49,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-4.17,multimedia,multimedia,multimedia,0.944
+INTERMARCHE,-5.83,supermarkets,supermarkets,supermarkets,0.936
+BURGER KING,-11.4,restaurants,restaurants,restaurants,0.932
+BETCLIC,-10.0,betting,betting,betting,0.989
+APPLE.COM/BILL,-2.04,multimedia,multimedia,multimedia,0.96
+TOTAL,-49.86,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+FRANPRIX,-6.54,supermarkets,supermarkets,supermarkets,0.956
+GRAND FRAIS,-58.71,supermarkets,supermarkets,supermarkets,0.989
+AUCHAN SUPERMAR,-62.29,supermarkets,supermarkets,supermarkets,0.96
+CARREFOUR COLLEG,-11.62,supermarkets,supermarkets,supermarkets,0.966
+LA BANQUE POSTALE,-350.0,atm,atm,atm,0.989
+RATP,-5.99,transport_means,transport_means,transport_means,0.922
+MC DONALD'S,-2.28,restaurants,restaurants,restaurants,0.97
+V AND B,-282.3,supermarkets,supermarkets,supermarkets,0.841
+LIDL,-23.09,supermarkets,supermarkets,supermarkets,0.977
+INTERMARCHE,-15.49,supermarkets,supermarkets,supermarkets,0.953
+LECLERC,-6.75,supermarkets,supermarkets,supermarkets,0.976
+INDIGO NE 999990,-21.05,transport_means,transport_means,transport_means,0.643
+SNCF OUIGO,-1.32,travel_means,travel_means,travel_means,0.967
+LE PETIT CASINO,-46.74,supermarkets,supermarkets,supermarkets,0.902
+SARL UN DOS TRES,-9.51,restaurants,restaurants,restaurants,0.913
+CANAL PLUS FR,-17.64,betting,multimedia,multimedia,0.979
+FDJ,-4.35,betting,betting,betting,0.994
+BURGER KING,-14.55,restaurants,restaurants,restaurants,0.89
+CARREFOUR EXPRES,-13.97,supermarkets,supermarkets,supermarkets,0.97
+CARREFOUR CITY,-7.12,supermarkets,supermarkets,supermarkets,0.967
+CARREFOURMARKET,-30.32,others_shopping,supermarkets,supermarkets,0.927
+CARREFOURMARKET,-12.1,supermarkets,supermarkets,supermarkets,0.945
+CARREFOUR MARKET,-28.14,supermarkets,supermarkets,supermarkets,0.997
+DEJBOX,-7.71,restaurants,restaurants,restaurants,0.959
+MC DONALD'S,-21.2,restaurants,restaurants,restaurants,0.978
+PHARM BORDEROUGE,-39.97,pharmacies,pharmacies,pharmacies,0.894
+MONOPRIX,-3.79,supermarkets,supermarkets,supermarkets,0.942
+BURGER KING,-11.55,restaurants,restaurants,restaurants,0.932
+CDISCOUNT,-20.18,others_shopping,others_shopping,others_shopping,0.926
+CARREFOUR CITY,-20.56,supermarkets,supermarkets,supermarkets,0.967
+ESCOTA,-52.09,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.953
+AUCHAN SUPERMAR,-90.25,supermarkets,supermarkets,supermarkets,0.961
+UBER   *ONE MEMBERSHIP,-0.7,transport_means,transport_means,transport_means,0.937
+LA BELLE EPOQUE,-2.74,restaurants,transport_means,transport_means,0.67
+PAYPAL *PMNTSBVEATS,-38.07,restaurants,restaurants,restaurants,0.991
+AUCHAN SUPERMAR,-8.29,supermarkets,supermarkets,supermarkets,0.969
+AUCHAN SUPERMAR,-6.64,supermarkets,supermarkets,supermarkets,0.966
+MC DONALD S,-16.99,restaurants,restaurants,restaurants,0.962
+FRANPRIX,-2.43,supermarkets,supermarkets,supermarkets,0.959
+COFIROUTE,-2.57,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.967
+GOOGLE *YouTube,-7.42,multimedia,multimedia,multimedia,0.883
+E.LECLERC WEB,-8.51,supermarkets,supermarkets,supermarkets,0.962
+MAC DONALD'S,-16.29,restaurants,restaurants,restaurants,0.979
+AUCHAN SUPERMAR,-8.25,supermarkets,supermarkets,supermarkets,0.968
+CASH SERVICES,-50.0,atm,atm,atm,0.963
+CARREFOURMARKET,-3.56,supermarkets,supermarkets,supermarkets,0.946
+MONOPRIX,-4.71,supermarkets,supermarkets,supermarkets,0.958
+SNCF-VOYAGEURS,-2.16,travel_means,travel_means,travel_means,0.928
+BURGER KING,-7.96,restaurants,restaurants,restaurants,0.813
+UBR* PENDING.UBER.COM,-7.09,transport_means,transport_means,transport_means,0.926
+APPLE.COM/BILL,-15.8,multimedia,multimedia,multimedia,0.962
+UBR* PENDING.UBER.COM,-14.84,transport_means,transport_means,transport_means,0.967
+MC DONALD'S,-8.44,restaurants,restaurants,restaurants,0.98
+INTERMARCHE,-33.06,supermarkets,supermarkets,supermarkets,0.944
+APPLE.COM/BILL,-26.92,multimedia,multimedia,multimedia,0.947
+BlaBlaCar Carpool,-5.99,transport_means,transport_means,transport_means,0.967
+SHOP COIFFURE,-20.25,hairdresser,hairdresser,hairdresser,0.979
+PASS CB DIJON,-49.02,transport_means,transport_means,transport_means,0.508
+SNCF VOYAGEURS,-23.74,travel_means,travel_means,travel_means,0.896
+MC DONALDS,-16.89,restaurants,restaurants,restaurants,0.977
+CDISCOUNT,-2.88,others_shopping,others_shopping,others_shopping,0.913
+BlaBlaCar Carpool,-2.84,restaurants,transport_means,transport_means,0.897
+WINAMAX FR,-62.42,betting,betting,betting,0.927
+TEMU.COM,-2.4,others_shopping,others_shopping,others_shopping,0.891
+APPLE.COM/BILL,-1.77,multimedia,multimedia,multimedia,0.962
+TRANSDEV GD CHAM,-14.78,transport_means,transport_means,transport_means,0.714
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.941
+CARREFOUR,-35.63,supermarkets,supermarkets,supermarkets,0.961
+AUTOROUTES DU S,-3.9,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.996
+INTERMARCHE,-5.14,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR,-6.55,restaurants,supermarkets,supermarkets,0.964
+APRR,-22.88,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.856
+CARREFOUR MARKET,-9.22,supermarkets,supermarkets,supermarkets,0.998
+TOTAL,-1.68,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.975
+FRANPRIX,-2.92,supermarkets,supermarkets,supermarkets,0.95
+APPLE.COM/BILL,-10.44,multimedia,multimedia,multimedia,0.964
+M TAG VOYAGE CB,-1.82,transport_means,transport_means,transport_means,0.892
+Voi FR,-0.45,transport_means,transport_means,transport_means,0.951
+FRANPRIX,-22.66,restaurants,supermarkets,supermarkets,0.955
+INTERMARCHE,-8.4,supermarkets,supermarkets,supermarkets,0.936
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.964
+Prime Video,-10.21,multimedia,multimedia,multimedia,0.959
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+MONOPRIX,-43.2,supermarkets,supermarkets,supermarkets,0.942
+EXPRESS MARKET,-36.26,supermarkets,supermarkets,supermarkets,0.975
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.961
+MAC DONALD'S,-25.07,restaurants,restaurants,restaurants,0.966
+Lidl sagt Danke,-76.15,supermarkets,supermarkets,supermarkets,0.799
+INDIGO,-2.47,transport_means,transport_means,transport_means,0.838
+BURGER KING,-4.49,restaurants,restaurants,restaurants,0.926
+MC DONALD S,-4.03,restaurants,restaurants,restaurants,0.975
+MC DONALD'S,-17.41,restaurants,restaurants,restaurants,0.978
+CARREFOURMARKET,-3.76,supermarkets,supermarkets,supermarkets,0.946
+BETCLIC,-50.0,betting,betting,betting,0.989
+APPLE.COM/BILL,-2.43,multimedia,multimedia,multimedia,0.9
+RETRAIT DAB,-190.0,atm,atm,atm,0.969
+APPLE.COM/BILL,-10.05,multimedia,multimedia,multimedia,0.945
+Google YouTubePremium,-1.96,multimedia,multimedia,multimedia,0.966
+LA SOCIETE GENERALE,-20.0,atm,supermarkets,atm,0.49
+SERVICE NAVIGO,-13.45,transport_means,transport_means,transport_means,0.843
+INTERMARCHE,-63.55,supermarkets,supermarkets,supermarkets,0.951
+CARREFOUR CITY,-2.67,supermarkets,supermarkets,supermarkets,0.967
+BK K0010 PARIS,-11.11,restaurants,restaurants,restaurants,0.878
+E.LECLERC WEB,-10.87,supermarkets,supermarkets,supermarkets,0.972
+AUTOROUTES DU S,-3.23,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+ILEVIA DAT METRO,-2.26,transport_means,transport_means,transport_means,0.97
+BURGER KING,-12.75,restaurants,restaurants,restaurants,0.932
+PIZZA TIME,-15.15,restaurants,restaurants,restaurants,0.952
+DEJBOX,-11.55,restaurants,restaurants,restaurants,0.959
+REGIE LIGNE D AZUR,-12.69,transport_means,transport_means,transport_means,0.793
+PERIPHERIQUE NORD DE LYON,-20.02,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.793
+CARREFOUR MARKET,-7.27,supermarkets,supermarkets,supermarkets,0.997
+CARREFOUR CITY,-4.14,supermarkets,supermarkets,supermarkets,0.967
+PICTO CONNEXIONS,-31.95,restaurants,restaurants,restaurants,0.813
+APPLE.COM/BILL,-3.27,multimedia,multimedia,multimedia,0.963
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+PRETAMANGER,-9.48,restaurants,restaurants,restaurants,0.962
+MCDONALDS,-7.0,transport_means,restaurants,restaurants,0.963
+UBR* PENDING.UBER.COM,-4.7,restaurants,transport_means,transport_means,0.969
+UBER *TRIP HELP.UBER.COM,-3.44,transport_means,transport_means,transport_means,0.956
+APPLE.COM/BILL,-20.5,multimedia,multimedia,multimedia,0.906
+APPLE.COM/BILL,-6.1,multimedia,multimedia,multimedia,0.945
+FDJ OBGF,-9.84,betting,betting,betting,0.909
+APPLE.COM/BILL,-10.5,multimedia,multimedia,multimedia,0.964
+PAYPAL *ITUNESAPPST APPLE,-9.37,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-2.13,multimedia,multimedia,multimedia,0.943
+APPLE.COM/BILL,-16.37,multimedia,multimedia,multimedia,0.946
+APPLE.COM/BILL,-13.3,multimedia,multimedia,multimedia,0.964
+AUTOROUTES DU S,-20.01,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+RETRAIT DAB,-10.0,atm,atm,atm,0.953
+MC DONALD'S,-5.53,restaurants,restaurants,restaurants,0.976
+APPLE.COM/BILL,-6.05,multimedia,multimedia,multimedia,0.945
+SERVICE NAVIGO,-3.82,transport_means,transport_means,transport_means,0.928
+Google One,-3.08,multimedia,multimedia,multimedia,0.974
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.945
+TOTAL,-5.99,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.949
+INTERMARCHE,-6.84,supermarkets,supermarkets,supermarkets,0.962
+CARREFOUR,-11.65,supermarkets,supermarkets,supermarkets,0.972
+INTERMARCHE,-29.6,supermarkets,supermarkets,supermarkets,0.952
+LIDL,-82.42,supermarkets,supermarkets,supermarkets,0.974
+WL*GOOGLE,-7.27,multimedia,multimedia,multimedia,0.988
+PHIE DU CENTRE,-14.99,pharmacies,pharmacies,pharmacies,0.965
+APPLE.COM/BILL,-3.06,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-4.01,multimedia,multimedia,multimedia,0.963
+O BARBIER,-50.0,hairdresser,hairdresser,hairdresser,0.944
+FRANCK PROVOST,-215.29,hairdresser,hairdresser,hairdresser,0.982
+EasyPark SARL,-2.51,transport_means,transport_means,transport_means,0.701
+Adobe Systems Software Ir,-7.99,multimedia,multimedia,multimedia,0.968
+SARL MARTIDIS,-16.29,supermarkets,supermarkets,supermarkets,0.957
+APPLE.COM/BILL,-18.08,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-10.24,multimedia,multimedia,multimedia,0.964
+WINAMAX FR,-10.0,betting,betting,betting,0.956
+TEMU.COM,-16.2,others_shopping,others_shopping,others_shopping,0.91
+E. LECLERC,-29.1,supermarkets,supermarkets,supermarkets,0.982
+SERVICE NAVIGO,-3.76,transport_means,transport_means,transport_means,0.965
+APPLE.COM/BILL,-4.53,multimedia,multimedia,multimedia,0.963
+MCDONALD'S,-13.22,restaurants,restaurants,restaurants,0.957
+CARREFOUR CITY,-6.4,supermarkets,supermarkets,supermarkets,0.976
+E.LECLERC WEB,-25.9,supermarkets,supermarkets,supermarkets,0.979
+MC DONALD S,-10.97,restaurants,restaurants,restaurants,0.981
+UBER   *ONE MEMBERSHIP,-11.64,transport_means,transport_means,transport_means,0.929
+CARREFOUR MARKET,-13.94,supermarkets,supermarkets,supermarkets,0.997
+Google One,-8.88,multimedia,multimedia,multimedia,0.976
+INTERMARCHE MAG,-6.36,supermarkets,supermarkets,supermarkets,0.932
+SODEXO R GARROS,-55.91,restaurants,restaurants,,0.966
+NETFLIX.COM,-1.78,others_shopping,multimedia,multimedia,0.956
+MC DONALD'S,-1.02,restaurants,restaurants,restaurants,0.969
+BURGER KING,-7.11,restaurants,restaurants,restaurants,0.921
+WINAMAX FR,-206.52,betting,betting,betting,0.945
+V AND B,-10.07,supermarkets,supermarkets,supermarkets,0.716
+Netflix.com,-7.56,multimedia,multimedia,multimedia,0.952
+APPLE.COM/BILL,-8.49,multimedia,multimedia,multimedia,0.964
+Pont de NDIE,-12.21,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.667
+GRAND FRAIS,-33.88,supermarkets,supermarkets,supermarkets,0.984
+INTERMARCHE DOJOMAKLO,-71.87,supermarkets,supermarkets,supermarkets,0.919
+APPLE.COM/BILL,-18.13,multimedia,multimedia,multimedia,0.989
+COCCIMARKET,-57.49,supermarkets,supermarkets,supermarkets,0.981
+ESSO ANGERS SUD,-0.24,tolls_gas_stations,tolls_gas_stations,,0.827
+INTERMARCHE,-9.41,supermarkets,supermarkets,supermarkets,0.944
+MC DONALD'S,-8.59,restaurants,restaurants,restaurants,0.981
+FRANPRIX,-4.89,supermarkets,supermarkets,supermarkets,0.956
+APPLE.COM/BILL,-12.11,multimedia,multimedia,multimedia,0.964
+MCDO LOHEARCHES,-1.0,restaurants,restaurants,restaurants,0.947
+MAMP Mobilites,-0.51,travel_means,travel_means,travel_means,0.891
+APPLE.COM/BILL,-1.0,multimedia,multimedia,multimedia,0.962
+PPG*BEAUTY COIFFURE,-15.0,hairdresser,hairdresser,hairdresser,0.932
+Burger King,-5.16,restaurants,restaurants,restaurants,0.92
+COCCI MARKET,-2.71,supermarkets,supermarkets,supermarkets,0.992
+DeezerFR DEEZER,-3.06,multimedia,multimedia,multimedia,0.782
+WINAMAX FR,-11.63,betting,betting,betting,0.9
+STATION TOTAL,-25.8,tolls_gas_stations,tolls_gas_stations,supermarkets,0.957
+AUTOROUTES DU S,-7.8,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+CARREFOUR CITY,-3.07,supermarkets,supermarkets,supermarkets,0.976
+T CHAMPIONS BURGER GIRA 5,-226788.68,restaurants,restaurants,restaurants,0.925
+PHARMACIE DU CEN,-6.76,pharmacies,pharmacies,,0.996
+SAS  CAPSUD EXPLOITATION,-50.15,supermarkets,supermarkets,supermarkets,0.73
+MONOPRIX,-22.51,supermarkets,supermarkets,supermarkets,0.942
+UBR* PENDING.UBER.COM,-12.48,transport_means,transport_means,transport_means,0.923
+GIE PMU,-10.0,betting,betting,betting,0.991
+TOTAL,-0.75,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.944
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.945
+APPLE.COM/BILL,-16.88,multimedia,multimedia,multimedia,0.965
+SMTPC,-34.3,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.893
+PHCIE REYNAUD,-1.28,pharmacies,pharmacies,,0.86
+MC DONALD S,-19.96,restaurants,restaurants,restaurants,0.978
+GSF P-WSProcessing,-20.5,multimedia,betting,,0.916
+MC DONALDS,-24.16,restaurants,restaurants,restaurants,0.977
+AUTOGRILL,-10.53,restaurants,restaurants,,0.442
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+FDJ,-17.1,betting,betting,betting,0.994
+CARREFOUR CHALON,-1.07,supermarkets,supermarkets,supermarkets,0.954
+MONOPRIX,-2.69,restaurants,supermarkets,supermarkets,0.942
+UBR* PENDING.UBER.COM,-3.72,transport_means,transport_means,transport_means,0.931
+FDJ,-21.5,betting,betting,betting,0.994
+AUCHAN SUPERMAR,-15.75,supermarkets,supermarkets,supermarkets,0.967
+CARREFOUR CITY,-2.17,supermarkets,supermarkets,supermarkets,0.961
+CARREFOUR,-3.21,supermarkets,supermarkets,supermarkets,0.962
+FDJ,-10.0,betting,betting,betting,0.994
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.964
+NETFLIX.COM,-24.32,multimedia,multimedia,multimedia,0.954
+Voi FR,-23.35,transport_means,transport_means,transport_means,0.953
+APPLE.COM/BILL,-6.89,multimedia,multimedia,multimedia,0.945
+Joe  THE JUICE NICE S,-5.9,restaurants,restaurants,restaurants,0.968
+MC DONALD S,-4.31,transport_means,restaurants,restaurants,0.976
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.945
+APPLE.COM/BILL,-14.95,multimedia,multimedia,multimedia,0.946
+CARREFEXPRESSSCO,-84.12,supermarkets,supermarkets,supermarkets,0.616
+LA SOCIETE GENERALE,-400.0,atm,atm,atm,0.986
+APPLE.COM/BILL,-6.05,multimedia,multimedia,multimedia,0.945
+UBER * PENDING,-2.53,transport_means,transport_means,transport_means,0.707
+TOTAL,-69.56,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+DeezerFR DEEZER,-1.14,multimedia,multimedia,multimedia,0.881
+AUTOROUTES DU S,-82.82,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+RATP,-2.02,transport_means,transport_means,transport_means,0.763
+MAIRIE DE PARIS,-8.29,transport_means,transport_means,transport_means,0.939
+ILEVIA DAT METRO,-5.53,transport_means,transport_means,transport_means,0.979
+ATAC TAP&GO,-13.74,transport_means,transport_means,transport_means,0.879
+APPLE.COM/BILL,-2.91,multimedia,multimedia,multimedia,0.963
+ESCOTA,-18.29,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.973
+CARREFOUR IVRY,-17.6,supermarkets,supermarkets,,0.882
+UBR* PENDING.UBER.COM,-15.55,transport_means,transport_means,transport_means,0.937
+CREATE,-0.23,hairdresser,restaurants,hairdresser,0.588
+MCDONALD S,-27.4,restaurants,restaurants,restaurants,0.955
+APPLE.COM/BILL,-2.38,multimedia,multimedia,multimedia,0.9
+Calao 53,-0.57,supermarkets,supermarkets,supermarkets,0.805
+COCCI MARKET,-19.58,restaurants,supermarkets,supermarkets,0.993
+PAYPAL *PMNTSBVEATS,-13.23,restaurants,restaurants,restaurants,0.991
+E LECLERC,-6.94,supermarkets,supermarkets,supermarkets,0.984
+CROUS,-0.78,restaurants,restaurants,restaurants,0.953
+AUCHAN SUPERMAR,-2.0,supermarkets,supermarkets,supermarkets,0.969
+CARREFOUR.FR,-3.61,supermarkets,supermarkets,supermarkets,0.962
+FRANPRIX,-5.24,supermarkets,supermarkets,supermarkets,0.95
+MONOP4801,-8.47,supermarkets,supermarkets,supermarkets,0.926
+E LECLERC,-38.29,supermarkets,supermarkets,supermarkets,0.984
+APPLE.COM/BILL,-9.99,betting,multimedia,multimedia,0.964
+AUCHAN SUPERMAR,-0.48,supermarkets,supermarkets,supermarkets,0.971
+CARREFOUR EXPRESS,-27.88,supermarkets,supermarkets,supermarkets,0.934
+LIDL,-762.49,supermarkets,supermarkets,supermarkets,0.945
+SANEF,-1.11,supermarkets,tolls_gas_stations,tolls_gas_stations,0.896
+CARREFOUR CITY,-24.37,supermarkets,supermarkets,supermarkets,0.975
+APPLE.COM/BILL,-16.03,multimedia,multimedia,multimedia,0.898
+GRAND FRAIS,-10.14,supermarkets,supermarkets,supermarkets,0.988
+APPLE.COM/BILL,-16.2,multimedia,multimedia,multimedia,0.898
+INTERMARCHE,-3.69,supermarkets,supermarkets,supermarkets,0.944
+FRANCK PROVOST,-13.59,hairdresser,hairdresser,hairdresser,0.96
+GOOGLE *Phone Dialer C,-1.79,betting,multimedia,,0.937
+CARREFOUR CITY,-22.0,supermarkets,supermarkets,supermarkets,0.967
+TOTAL,-5.27,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.97
+CARREFOUR EXPRES,-18.05,supermarkets,supermarkets,supermarkets,0.967
+INTERMARCHE,-5.37,supermarkets,supermarkets,supermarkets,0.936
+CARREFOURMARKET,-0.82,supermarkets,supermarkets,supermarkets,0.946
+PHARMACIE CENTRA,-9.36,pharmacies,pharmacies,pharmacies,0.986
+APPLE.COM/BILL,-1.81,multimedia,multimedia,multimedia,0.962
+ADP ROISSY PAB,-0.9,transport_means,restaurants,,0.381
+AMAZON EU SARL,-3087.48,others_shopping,others_shopping,others_shopping,0.977
+CASH SERVICES,-60.0,atm,atm,atm,0.964
+APPLE.COM/BILL,-11.82,multimedia,multimedia,multimedia,0.976
+SC-FRANPRIX,-75.62,supermarkets,supermarkets,supermarkets,0.797
+MCDONALD'S,-0.77,restaurants,restaurants,restaurants,0.947
+CENTRE LECLERC,-35.44,restaurants,supermarkets,supermarkets,0.929
+CARREFOUR.FR,-7.6,supermarkets,supermarkets,supermarkets,0.962
+LA TAVERNE,-31.78,restaurants,restaurants,restaurants,0.915
+CARREFOUR CITY,-83.62,supermarkets,supermarkets,supermarkets,0.974
+LIDL,-13.08,supermarkets,supermarkets,supermarkets,0.977
+CASH SERVICES,-50.0,atm,transport_means,atm,0.609
+E.LECLERC WEB,-2.71,supermarkets,supermarkets,supermarkets,0.971
+COFIROUTE,-87.19,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.965
+WL*GOOGLE,-1.01,multimedia,multimedia,multimedia,0.99
+BETCLIC,-10.0,betting,betting,betting,0.988
+INTERMARCHE,-23.96,restaurants,supermarkets,supermarkets,0.936
+CARREFOUR IVRY,-5.6,supermarkets,supermarkets,,0.864
+MONOP4801,-62.41,supermarkets,supermarkets,supermarkets,0.676
+CARREFOUR PARTDI,-42.54,supermarkets,supermarkets,supermarkets,0.724
+PMU,-28.75,betting,betting,betting,0.993
+SAS  SUPER U,-6.14,supermarkets,supermarkets,supermarkets,0.947
+CARREFOUR AUTEUI,-6.23,supermarkets,supermarkets,,0.914
+MC DONALD S  SC,-17.9,restaurants,restaurants,restaurants,0.953
+MC DONALDS,-22.76,restaurants,restaurants,restaurants,0.977
+INTERMARCHE,-7.43,supermarkets,supermarkets,supermarkets,0.936
+NETTO,-78.67,supermarkets,supermarkets,supermarkets,0.934
+CARREFOUR CITY,-20.63,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-1082.66,betting,multimedia,multimedia,0.951
+CARREFOUR MARKET,-25.73,supermarkets,supermarkets,supermarkets,0.997
+MONOP,-17.66,supermarkets,supermarkets,supermarkets,0.924
+CASH SERVICES,-20.0,atm,atm,atm,0.957
+LA BELLE EPOQUE,-5.83,restaurants,transport_means,transport_means,0.731
+AUCHAN SUPERMAR,-10.29,supermarkets,supermarkets,supermarkets,0.968
+NETFLIX.COM,-0.09,multimedia,multimedia,multimedia,0.946
+MCDONALD S,-4.8,restaurants,restaurants,restaurants,0.953
+TY VORN,-9.45,restaurants,restaurants,,0.389
+MC DONALD S  SC,-9.05,restaurants,restaurants,restaurants,0.967
+INTERMARCHE,-14.4,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-19.48,supermarkets,supermarkets,supermarkets,0.967
+WINAMAX FR,-10.0,betting,betting,betting,0.954
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.945
+DOMINO'S PIZZA,-34.13,restaurants,restaurants,restaurants,0.909
+100% CROUSTI,-13709.55,restaurants,restaurants,,0.853
+SUPER U,-13.98,supermarkets,supermarkets,supermarkets,0.961
+Google One,-10.76,multimedia,multimedia,multimedia,0.963
+NETFLIX.COM,-8.72,multimedia,multimedia,multimedia,0.927
+WL*GOOGLE,-5.51,multimedia,multimedia,multimedia,0.995
+Swile,-26.18,restaurants,restaurants,restaurants,0.944
+APPLE.COM/BILL,-12.84,multimedia,multimedia,multimedia,0.946
+MAC DONALD S,-52.36,restaurants,restaurants,restaurants,0.978
+LA BANQUE POSTALE,-50.0,atm,atm,atm,0.985
+ATMB,-67.59,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.852
+APPLE.COM/BILL,-347.43,multimedia,multimedia,multimedia,0.966
+QPLD P1P2 BS,-11.93,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.895
+SOCOMEX,-12.4,supermarkets,supermarkets,supermarkets,0.865
+APPLE.COM/BILL,-9.07,multimedia,multimedia,multimedia,0.964
+INTERMARCHE MAGASIN,-8.22,supermarkets,supermarkets,supermarkets,0.798
+TOTAL,-4.16,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.543
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+AUCHAN HYP 277,-5.84,supermarkets,supermarkets,supermarkets,0.976
+SAS  SAINT GENESTIS,-13.92,supermarkets,supermarkets,supermarkets,0.935
+CARREFOURCONTACT,-84.18,supermarkets,supermarkets,supermarkets,0.983
+INTERMARCHE,-1.83,supermarkets,supermarkets,supermarkets,0.936
+SDAL,-4.0,supermarkets,tolls_gas_stations,,0.369
+AUTOROUTES DU S,-3.33,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.978
+CARREFOUR CITY,-43.47,supermarkets,supermarkets,supermarkets,0.974
+APPLE.COM/BILL,-6.31,multimedia,multimedia,multimedia,0.92
+Dominos France,-32.89,restaurants,restaurants,restaurants,0.854
+MONOPRIX,-26.41,supermarkets,supermarkets,supermarkets,0.949
+WL*GOOGLE,-27.19,multimedia,multimedia,multimedia,0.996
+MC DONALD S,-10.07,restaurants,restaurants,restaurants,0.981
+UBR* PENDING.UBER.COM,-0.45,transport_means,transport_means,transport_means,0.948
+PITAYA,-40.59,restaurants,restaurants,,0.67
+MONOPRIX,-3.2,supermarkets,supermarkets,supermarkets,0.942
+FDJ,-5.91,betting,betting,betting,0.994
+BURGER KING,-11.03,restaurants,restaurants,restaurants,0.924
+SOFHYPER,-35.05,supermarkets,supermarkets,supermarkets,0.901
+MONOP,-5.01,supermarkets,supermarkets,supermarkets,0.924
+MCDONALDS,-17.41,restaurants,restaurants,restaurants,0.956
+TRAINLINE,-3.07,travel_means,travel_means,travel_means,0.794
+UBER * PENDING,-4.71,transport_means,transport_means,transport_means,0.893
+Betclic,-119.74,betting,betting,betting,0.945
+CIC GME CENTRE OUEST,-50.0,atm,atm,,0.823
+SOFHYPER,-4.05,supermarkets,supermarkets,supermarkets,0.889
+WINAMAX,-10.0,betting,betting,betting,0.956
+MAC DONALD'S,-10.75,restaurants,restaurants,restaurants,0.978
+PHARMA MATERNITE,-19.04,pharmacies,pharmacies,pharmacies,0.915
+CARREFOUR,-69.94,supermarkets,supermarkets,supermarkets,0.971
+BETCLIC,-19.01,betting,betting,betting,0.99
+STATION AVIA,-4.25,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.985
+EIF ARENAS,-22.23,restaurants,supermarkets,,0.46
+NETFLIX.COM,-26.34,multimedia,multimedia,multimedia,0.954
+GRAND PARIS SEINE OUEST,-3.23,transport_means,restaurants,travel_means,0.538
+MC DONALD'S,-7.25,restaurants,restaurants,restaurants,0.976
+PHARMACIE,-8.35,pharmacies,pharmacies,pharmacies,0.996
+APPLE.COM/BILL,-283.02,multimedia,multimedia,multimedia,0.949
+VELOV INTERNET,-1.51,transport_means,transport_means,transport_means,0.761
+APPLE.COM/BILL,-15.85,multimedia,multimedia,multimedia,0.946
+E.LECLERC WEB,-18.45,supermarkets,supermarkets,supermarkets,0.983
+SITIS,-9.78,supermarkets,supermarkets,supermarkets,0.956
+BENE BONO,-7.1,supermarkets,restaurants,,0.339
+INTERMARCHE MASC,-20.46,supermarkets,supermarkets,supermarkets,0.93
+MONOPRIX,-16.83,supermarkets,supermarkets,supermarkets,0.942
+UBER   *ONE MEMBERSHIP,-6.0,transport_means,transport_means,transport_means,0.833
+GOOGLE*SUMMER WALLPAP,-1.71,multimedia,multimedia,multimedia,0.93
+MC DONALD'S,-73551.46,restaurants,restaurants,restaurants,0.975
+APPLE.COM/BILL,-1.54,multimedia,multimedia,multimedia,0.962
+MICROSOFT*SUBSCRIPTION,-7.86,multimedia,multimedia,multimedia,0.952
+LE MONTANA,-9.89,restaurants,restaurants,restaurants,0.95
+APPLE.COM/BILL,-10.53,multimedia,multimedia,multimedia,0.964
+LA BANQUE POSTALE,-20.0,atm,atm,atm,0.983
+TEMU.COM,-25.62,supermarkets,others_shopping,others_shopping,0.914
+QUICK,-200.65,restaurants,restaurants,restaurants,0.93
+MC DO SS CONTACT,-15.5,restaurants,restaurants,restaurants,0.875
+SANEF,-22.13,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.915
+Microsoft,-15.42,multimedia,multimedia,,0.987
+CRUNCHYROLL.COM,-0.93,multimedia,multimedia,multimedia,0.931
+FRANCK PROVOST,-193.19,hairdresser,hairdresser,hairdresser,0.982
+BURGER KING,-10.76,restaurants,restaurants,restaurants,0.893
+MC DONALD S,-32.31,restaurants,restaurants,restaurants,0.967
+WWW.GRAB.COM,-2.17,transport_means,transport_means,transport_means,0.952
+APPLE.COM/BILL,-12.02,multimedia,multimedia,multimedia,0.964
+LIDL,-12.48,supermarkets,supermarkets,supermarkets,0.797
+SERVICE NAVIGO,-2.5,transport_means,transport_means,transport_means,0.958
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+UBR* PENDING.UBER.COM,-4.07,transport_means,transport_means,transport_means,0.966
+INTERMARCHE CALAO 231,-15.2,supermarkets,supermarkets,supermarkets,0.982
+Netflix.com,-3.08,multimedia,multimedia,multimedia,0.874
+UBER   *ONE MEMBERSHIP,-1.35,transport_means,transport_means,transport_means,0.917
+AUCHAN SUPERMAR,-74.51,supermarkets,supermarkets,supermarkets,0.959
+UBR* PENDING.UBER.COM,-0.2,transport_means,transport_means,transport_means,0.91
+INTERMARCHE,-9.96,supermarkets,supermarkets,supermarkets,0.953
+MONOPRIX,-15.48,supermarkets,supermarkets,supermarkets,0.958
+LECLERC ANGLET,-19.82,supermarkets,supermarkets,supermarkets,0.933
+APPLE.COM/BILL,-5.06,multimedia,multimedia,multimedia,0.963
+UBR* PENDING.UBER.COM,-0.91,transport_means,transport_means,transport_means,0.947
+MCDONALD'S LAMEN,-1.87,restaurants,restaurants,restaurants,0.953
+COMMUNE D ENGHIEN LES BAI,-2.71,transport_means,transport_means,transport_means,0.806
+RESTAURANT AQUAR,-44.07,restaurants,restaurants,restaurants,0.968
+INTERMARCHE,-48.32,supermarkets,supermarkets,supermarkets,0.952
+APPLE.COM/BILL,-17737.43,multimedia,multimedia,multimedia,0.966
+PHARMACIE SECRET,-17.63,pharmacies,pharmacies,,0.972
+497208300020536,-340.0,atm,atm,atm,0.95
+MC DONALDS,-8.88,restaurants,restaurants,restaurants,0.976
+Netflix.com,-0.53,multimedia,multimedia,multimedia,0.917
+TOTAL,-16.32,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.971
+INTERMARCHE,-3.55,supermarkets,supermarkets,supermarkets,0.954
+FDJ OBGF,-145.54,betting,betting,betting,0.983
+INTERMARCHE,-13.31,supermarkets,supermarkets,supermarkets,0.952
+EURL TALIMAP,-11.75,supermarkets,supermarkets,supermarkets,0.844
+MICROSOFT*SUBSCRIPTION,-7.99,multimedia,multimedia,multimedia,0.952
+INTERMARCHE,-17.51,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-3.51,supermarkets,supermarkets,supermarkets,0.976
+CARREFOUR MARKET,-89.29,supermarkets,supermarkets,supermarkets,0.997
+WINAMAX FR,-10.0,betting,betting,betting,0.932
+WINAMAX FR,-4.25,betting,betting,betting,0.94
+PHARMACIE NICE E,-23.97,pharmacies,pharmacies,,0.932
+INTERMARCHE,-14.17,supermarkets,supermarkets,supermarkets,0.953
+MC DONALD'S,-24.71,restaurants,restaurants,restaurants,0.978
+COCCI MARKET,-2.5,supermarkets,supermarkets,supermarkets,0.991
+RETRAIT DAB,-100.0,atm,atm,atm,0.729
+FRANPRIX,-18.02,supermarkets,supermarkets,supermarkets,0.948
+FEUILLETTE,-20.42,restaurants,restaurants,restaurants,0.719
+PAYPAL *FLIXBUS,-67.42,travel_means,travel_means,travel_means,0.383
+CENTRE LECLERC,-21.52,supermarkets,supermarkets,supermarkets,0.943
+MC DONALD'S,-29.04,restaurants,restaurants,restaurants,0.978
+CARREFEXPRESSSCO,-17.45,supermarkets,others_shopping,supermarkets,0.637
+MONOPRIX,-4.54,supermarkets,supermarkets,supermarkets,0.958
+TOTAL,-20.01,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.985
+PHARMACIE DES HA,-12.29,pharmacies,pharmacies,pharmacies,0.946
+MC DONALD S  SC,-7.85,restaurants,restaurants,restaurants,0.966
+L'ESPACE SANTE,-14.37,pharmacies,restaurants,,0.414
+SERVICE NAVIGO,-0.99,transport_means,transport_means,transport_means,0.968
+WINAMAX FR,-22.54,multimedia,betting,betting,0.954
+MONOPRIX,-21.6,supermarkets,supermarkets,supermarkets,0.944
+MC DONALD'S,-27.62,restaurants,restaurants,restaurants,0.953
+BURGER KING,-12.74,restaurants,restaurants,restaurants,0.924
+INTERMARCHE,-3.34,supermarkets,supermarkets,supermarkets,0.936
+CAREEM FOOD,-9.94,restaurants,restaurants,restaurants,0.917
+SODEXO VELODROM,-13.05,restaurants,restaurants,restaurants,0.959
+APPLE.COM/BILL,-22.82,multimedia,multimedia,multimedia,0.965
+SNCF-VOYAGEURS,-8.41,travel_means,travel_means,travel_means,0.944
+APPLE.COM/BILL,-15.46,multimedia,multimedia,multimedia,0.946
+INTERMARCHE,-6.64,supermarkets,supermarkets,supermarkets,0.944
+GLOBESWMF1,-20.38,restaurants,restaurants,,0.699
+APPLE.COM/BILL,-14.62,multimedia,multimedia,multimedia,0.965
+AUCHAN 0029M,-96.58,supermarkets,supermarkets,supermarkets,0.963
+UBER   *ONE MEMBERSHIP,-15.28,transport_means,transport_means,transport_means,0.928
+APPLE.COM/BILL,-1.82,multimedia,multimedia,multimedia,0.943
+APPLE.COM/BILL,-0.68,multimedia,multimedia,multimedia,0.962
+APPLE.COM/BILL,-11.9,multimedia,multimedia,multimedia,0.946
+SGO MTICK,-1.77,transport_means,transport_means,transport_means,0.918
+APPLE.COM/BILL,-7.71,multimedia,multimedia,multimedia,0.949
+GRAB RIDES-EC,-1.79,transport_means,transport_means,transport_means,0.859
+APPLE.COM/BILL,-13.85,multimedia,multimedia,multimedia,0.964
+APPLE.COM/BILL,-21.82,multimedia,multimedia,multimedia,0.965
+AMAZON EU SARL,-9.8,others_shopping,others_shopping,others_shopping,0.952
+APPLE.COM/BILL,-15.23,multimedia,multimedia,multimedia,0.949
+APPLE.COM/BILL,-10.05,multimedia,multimedia,multimedia,0.964
+PAYPAL *ITUNESAPPST APPLE,-3.07,multimedia,multimedia,multimedia,0.964
+SERVICE NAVIGO,-1501.35,transport_means,transport_means,transport_means,0.912
+TOTAL,-10.73,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.95
+APPLE.COM/BILL,-1.96,multimedia,multimedia,multimedia,0.963
+CASH SERVICES,-20.0,atm,atm,atm,0.957
+Google Beat Drive Pia,-10.21,multimedia,multimedia,,0.936
+SPAR,-25.59,supermarkets,supermarkets,supermarkets,0.908
+GRAND FRAIS,-2.22,supermarkets,supermarkets,supermarkets,0.988
+JEAN LOUIS DAVID,-21.6,hairdresser,hairdresser,hairdresser,0.911
+LECLERC,-4.89,supermarkets,supermarkets,supermarkets,0.976
+EasyPark SARL,-1.23,transport_means,transport_means,transport_means,0.806
+MC DONALD'S,-4.94,restaurants,restaurants,restaurants,0.976
+APPLE.COM/BILL,-0.49,multimedia,multimedia,multimedia,0.961
+Betclic,-17.76,betting,betting,betting,0.987
+FRANPRIX,-4.6,supermarkets,supermarkets,supermarkets,0.95
+FRANPRIX,-26.39,supermarkets,supermarkets,supermarkets,0.955
+MC DONALD'S,-48.97,restaurants,restaurants,restaurants,0.982
+MONOPRIX,-0.28,supermarkets,supermarkets,supermarkets,0.959
+JEAN LOUIS DAVID,-67.81,hairdresser,hairdresser,hairdresser,0.924
+RETRAIT DAB,-100.0,atm,atm,atm,0.966
+CARREFOUR,-12.11,supermarkets,supermarkets,supermarkets,0.966
+APRR NFC,-10.23,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.953
+INTERMARCHE,-76.04,supermarkets,supermarkets,supermarkets,0.936
+PHARMACIE DU RP,-2.24,pharmacies,pharmacies,,0.998
+SUPER U,-76.32,supermarkets,supermarkets,supermarkets,0.795
+MONOPRIX,-32.43,supermarkets,supermarkets,supermarkets,0.957
+FRANCK PROVOST,-26.82,hairdresser,hairdresser,hairdresser,0.976
+CARRE OPERA,-53.44,pharmacies,pharmacies,pharmacies,0.577
+BlaBlaCar Bus,-23.19,transport_means,transport_means,transport_means,0.986
+CASH SERVICES,-100.0,atm,atm,atm,0.967
+TRANSPORT ROCHEL,-14.82,transport_means,transport_means,,0.851
+SUPERETTE,-10.2,supermarkets,supermarkets,supermarkets,0.939
+FEUILLETTE,-3.65,restaurants,restaurants,restaurants,0.669
+AUCHAN SUPERMAR,-0.27,supermarkets,supermarkets,supermarkets,0.971
+SUBWAY,-28.07,restaurants,restaurants,restaurants,0.98
+MC DONALD'S,-27.79,transport_means,restaurants,restaurants,0.978
+MONOPRIX,-3.29,supermarkets,supermarkets,supermarkets,0.942
+CARREFOUR CITY,-73.42,supermarkets,supermarkets,supermarkets,0.966
+COCCI MARKET,-14.49,supermarkets,supermarkets,supermarkets,0.993
+APPLE.COM/BILL,-3.08,multimedia,multimedia,multimedia,0.943
+RETRAIT DAB,-310.0,transport_means,atm,atm,0.971
+LIDL,-16.89,supermarkets,supermarkets,supermarkets,0.979
+LA BANQUE POSTALE,-20.0,atm,atm,atm,0.983
+EasyPark SARL,-2.5,transport_means,transport_means,transport_means,0.803
+MC DONALD S,-22.8,restaurants,restaurants,restaurants,0.981
+MC DONALD'S,-1.19,restaurants,restaurants,restaurants,0.979
+UBR* PENDING.UBER.COM,-13.11,transport_means,transport_means,transport_means,0.934
+APPLE.COM/BILL,-9.2,multimedia,multimedia,multimedia,0.945
+SEGEP,-3.07,supermarkets,supermarkets,supermarkets,0.758
+SHOP COIFFURE,-15.28,hairdresser,hairdresser,hairdresser,0.971
+PHIE VACHE NOIRE,-31.56,pharmacies,pharmacies,,0.561
+453399199069230,-330.0,atm,atm,atm,0.95
+INTERMARCHE,-25.73,supermarkets,supermarkets,supermarkets,0.936
+Voi FR,-8.59,transport_means,transport_means,transport_means,0.965
+LIDL,-13.27,supermarkets,supermarkets,supermarkets,0.977
+Pont de NDIE,-9.52,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.46
+QUICK,-12.41,restaurants,restaurants,restaurants,0.941
+SERVICE NAVIGO,-1.52,transport_means,transport_means,transport_means,0.959
+SNCF-VOYAGEURS,-39.98,travel_means,travel_means,travel_means,0.91
+ESCOTA,-39.66,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.952
+NETTO,-2.46,supermarkets,supermarkets,supermarkets,0.528
+LA BANQUE POSTALE,-190.0,atm,atm,atm,0.988
+BURGER KING,-19.99,restaurants,restaurants,restaurants,0.935
+CARREFOUR,-8.56,supermarkets,supermarkets,supermarkets,0.972
+SPL RU,-9.67,transport_means,transport_means,transport_means,0.946
+SARL MARTIDIS,-22.93,supermarkets,supermarkets,supermarkets,0.95
+CARREFOUR CITY,-27.14,supermarkets,supermarkets,supermarkets,0.967
+FRANPRIX,-18.86,supermarkets,supermarkets,supermarkets,0.956
+497208300020563,-380.0,atm,atm,atm,0.951
+NETFLIX.COM,-26.25,multimedia,multimedia,multimedia,0.954
+CARREFOUR,-7.7,supermarkets,supermarkets,supermarkets,0.972
+CARREFOUR,-8.14,supermarkets,supermarkets,supermarkets,0.962
+CARREFOUR CITY,-18.53,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-20.24,multimedia,multimedia,multimedia,0.963
+CARREFOURMARKET,-17.47,supermarkets,supermarkets,supermarkets,0.944
+CARREFOUR BEGLES,-68.38,supermarkets,supermarkets,,0.952
+JEAN LOUIS DAVID,-21.23,hairdresser,hairdresser,hairdresser,0.849
+AUCHAN SUP 329,-7.49,supermarkets,supermarkets,supermarkets,0.981
+BETCLIC,-40.92,multimedia,betting,betting,0.98
+MC DONALD'S,-174259.26,restaurants,restaurants,restaurants,0.983
+C.R.O.U.S,-49.08,restaurants,restaurants,restaurants,0.906
+CHRISTOPHE CREVE,-31.8,restaurants,restaurants,restaurants,0.961
+UBR* PENDING.UBER.COM,-5.99,transport_means,transport_means,transport_means,0.927
+BURGER KING,-10.8,restaurants,restaurants,restaurants,0.931
+CARREFOUR EXPRES,-1.61,supermarkets,supermarkets,supermarkets,0.974
+453398198060184,-400.0,atm,atm,atm,0.951
+SPL RU,-29.16,transport_means,transport_means,transport_means,0.986
+RESTO MC DONALD'S,-6.41,restaurants,restaurants,restaurants,0.993
+APPLE.COM/BILL,-12.94,multimedia,multimedia,multimedia,0.967
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+MCDONALD'S,-55.08,restaurants,restaurants,restaurants,0.962
+MC DONALD'S,-16.1,restaurants,restaurants,restaurants,0.973
+PAYPAL *PMNTSBVEATS,-10.9,restaurants,restaurants,restaurants,0.985
+CARREFOUR COLLEG,-2.57,supermarkets,supermarkets,supermarkets,0.956
+MCDONALDS,-13.42,restaurants,restaurants,restaurants,0.965
+APPLE.COM/BILL,-1.9,multimedia,multimedia,multimedia,0.963
+CDISCOUNT,-12.0,others_shopping,others_shopping,others_shopping,0.932
+WINAMAX FR,-22.51,betting,betting,betting,0.867
+APPLE.COM/BILL,-20.48,multimedia,multimedia,multimedia,0.965
+UBER   *ONE MEMBERSHIP,-12.25,transport_means,transport_means,transport_means,0.929
+UBR* PENDING.UBER.COM,-2.27,transport_means,transport_means,transport_means,0.966
+RATP,-2.44,transport_means,transport_means,transport_means,0.929
+Swile,-14.78,restaurants,restaurants,restaurants,0.93
+SERVICE NAVIGO,-4.7,transport_means,transport_means,transport_means,0.981
+REST UNIVERSITAIRE RICHTE,-2.86,restaurants,restaurants,restaurants,0.889
+APPLE.COM/BILL,-2.64,multimedia,multimedia,multimedia,0.963
+APPLE.COM/BILL,-13.32,multimedia,multimedia,multimedia,0.946
+UBR* PENDING.UBER.COM,-9.73,transport_means,transport_means,transport_means,0.882
+BETCLIC,-2633.56,betting,betting,betting,0.981
+APRR NFC,-51.74,transport_means,tolls_gas_stations,tolls_gas_stations,0.955
+APPLE.COM/BILL,-1.94,multimedia,multimedia,multimedia,0.943
+COMMUNE DE TOURS,-3.53,transport_means,transport_means,,0.914
+SNCF VOYAGEURS,-10.92,travel_means,travel_means,travel_means,0.897
+CARREFOUR MARKET,-2.8,supermarkets,supermarkets,supermarkets,0.997
+Lidl sagt Danke,-1.2,supermarkets,supermarkets,supermarkets,0.814
+RETRAIT DAB,-50.0,atm,atm,atm,0.962
+Google One,-2.8,multimedia,multimedia,multimedia,0.959
+RETRAIT DAB,-0.0,atm,atm,atm,0.932
+TRESO CONTROLE AUTOMATISE,-0.72,transport_means,transport_means,transport_means,0.957
+BURGER KING,-10.75,restaurants,restaurants,restaurants,0.924
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.945
+MAIRIE DE PARIS,-2.48,transport_means,transport_means,transport_means,0.972
+MC DONALD,-19.61,restaurants,restaurants,restaurants,0.97
+EAT SALAD,-5.75,restaurants,restaurants,restaurants,0.72
+RATP,-1.23,transport_means,transport_means,transport_means,0.969
+MONOPRIX,-15.23,supermarkets,supermarkets,supermarkets,0.949
+TOTAL,-75.24,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.954
+BURGER KING,-8.57,restaurants,restaurants,restaurants,0.93
+INTERMARCHE,-19.32,supermarkets,supermarkets,supermarkets,0.936
+La Cite Fertile,-2.31,restaurants,restaurants,,0.64
+APPLE.COM/BILL,-13.27,multimedia,multimedia,multimedia,0.946
+SA DESTRELLAN,-1.65,supermarkets,supermarkets,supermarkets,0.909
+ADOBE  *ADOBE,-7.99,multimedia,multimedia,multimedia,0.958
+E LECLERC,-15.1,supermarkets,supermarkets,supermarkets,0.983
+GRAND BAR,-4.53,restaurants,restaurants,restaurants,0.555
+AUCHAN SUPERMAR,-5.63,supermarkets,supermarkets,supermarkets,0.967
+CARREFOUR MARKET,-38.32,supermarkets,supermarkets,supermarkets,0.997
+BURGER KING,-10.19,restaurants,restaurants,restaurants,0.931
+VIVAL,-15.71,supermarkets,supermarkets,supermarkets,0.957
+FDJ,-100.85,betting,betting,betting,0.993
+AMAZON EU SARL,-17.23,multimedia,others_shopping,others_shopping,0.955
+UBR* PENDING.UBER.COM,-1.94,transport_means,transport_means,transport_means,0.885
+BENE BONO,-324.05,supermarkets,restaurants,,0.352
+APPLE.COM/BILL,-20.91,multimedia,multimedia,multimedia,0.946
+CDISCOUNT,-37.13,others_shopping,others_shopping,others_shopping,0.894
+HYPER U,-14.39,supermarkets,supermarkets,,0.761
+UBER   *ONE MEMBERSHIP,-4575.46,transport_means,transport_means,transport_means,0.882
+INTERMARCHE,-6.82,supermarkets,supermarkets,supermarkets,0.953
+APPLE.COM/BILL,-6.23,multimedia,multimedia,multimedia,0.964
+CARREFOUR DI,-66.71,supermarkets,supermarkets,,0.955
+INTERMARCHE,-25.77,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-0.75,supermarkets,supermarkets,supermarkets,0.967
+SERVICE NAVIGO,-11.47,transport_means,transport_means,transport_means,0.961
+MC DONALD'S,-8.53,restaurants,restaurants,restaurants,0.972
+SUPERETTE,-4.48,supermarkets,supermarkets,supermarkets,0.915
+AUCHAN 0029M,-91.06,supermarkets,supermarkets,supermarkets,0.965
+TCL,-10.54,travel_means,travel_means,travel_means,0.982
+SODEXO VELODROM,-7.91,restaurants,restaurants,restaurants,0.951
+LECLERC,-11.14,supermarkets,supermarkets,supermarkets,0.975
+SODEXO WEB,-14.08,restaurants,restaurants,restaurants,0.945
+PAYPAL *PMNTSBVEATS,-13.63,restaurants,restaurants,restaurants,0.992
+AUCHAN SUPERMAR,-3.72,restaurants,supermarkets,supermarkets,0.968
+UBR* PENDING.UBER.COM,-2.22,transport_means,transport_means,transport_means,0.947
+PAYPAL *PMNTSBVEATS,-9.23,restaurants,restaurants,restaurants,0.99
+APPLE.COM/BILL,-17.91,multimedia,multimedia,multimedia,0.965
+Disney Plus,-10323.18,multimedia,multimedia,multimedia,0.982
+INTERMARCHE,-3.82,supermarkets,supermarkets,supermarkets,0.936
+Swile,-27.16,restaurants,restaurants,restaurants,0.957
+UBR* PENDING.UBER.COM,-1.16,transport_means,transport_means,transport_means,0.966
+PRET A MANGER,-3.47,restaurants,restaurants,restaurants,0.842
+CASH SERVICES,-1000.0,atm,atm,atm,0.976
+BURGER KING,-2.46,restaurants,restaurants,restaurants,0.923
+MCDONALD'S,-8.13,restaurants,restaurants,restaurants,0.918
+BURGER KING,-42.1,restaurants,restaurants,restaurants,0.951
+AUTOROUTES DU S,-10.49,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+COOLTRA,-1.05,transport_means,transport_means,transport_means,0.872
+APPLE.COM/BILL,-0.52,multimedia,multimedia,multimedia,0.941
+UBER   *ONE MEMBERSHIP,-4.71,transport_means,transport_means,transport_means,0.933
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.966
+APPLE.COM/BILL,-390.12,multimedia,multimedia,multimedia,0.966
+Dott bike ride,-2.51,transport_means,transport_means,transport_means,0.991
+APPLE.COM/BILL,-0.14,multimedia,multimedia,multimedia,0.961
+SNCF-VOYAGEURS,-125.98,travel_means,travel_means,travel_means,0.946
+UBER * PENDING,-1.82,transport_means,transport_means,transport_means,0.95
+NETFLIX.COM,-7.54,multimedia,multimedia,multimedia,0.952
+Napoleon Games,-10.0,betting,multimedia,,0.556
+UBR* PENDING.UBER.COM,-2.51,transport_means,transport_means,transport_means,0.97
+BURGER KING,-3.25,restaurants,restaurants,restaurants,0.924
+MONOPRIX,-3.61,supermarkets,supermarkets,supermarkets,0.942
+Carte Ticket Restaurant,-7.72,restaurants,restaurants,restaurants,0.977
+PDC SERV,-10.21,tolls_gas_stations,tolls_gas_stations,,0.676
+LIDL,-322.47,supermarkets,supermarkets,supermarkets,0.972
+NETTO,-3.09,supermarkets,supermarkets,supermarkets,0.937
+APPLE.COM/BILL,-10.12,multimedia,multimedia,multimedia,0.964
+CARREFOUR SCT,-3.67,supermarkets,supermarkets,supermarkets,0.956
+INTERMARCHE,-5.25,supermarkets,supermarkets,supermarkets,0.962
+AUCHAN 0029M,-8.29,supermarkets,supermarkets,supermarkets,0.972
+MCDONALD'S,-73195.82,restaurants,restaurants,restaurants,0.953
+SUPERMARCHE MATCH,-2.2,supermarkets,supermarkets,supermarkets,0.968
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.923
+LYON RESTO,-3.61,restaurants,restaurants,restaurants,0.915
+UBER   *ONE MEMBERSHIP,-11.82,transport_means,transport_means,transport_means,0.826
+CARREFOUR MARKET,-15.09,supermarkets,supermarkets,supermarkets,0.997
+ATMB PISTE,-2.76,tolls_gas_stations,tolls_gas_stations,,0.88
+MC DONALD'S,-12.8,restaurants,restaurants,restaurants,0.977
+MC DONALD'S,-0.83,restaurants,restaurants,restaurants,0.973
+INTERMARCHE,-4.1,supermarkets,supermarkets,supermarkets,0.936
+LA CROISSANTERIE,-0.29,restaurants,restaurants,restaurants,0.5
+CARREFOUR MARKET,-5.27,supermarkets,supermarkets,supermarkets,0.997
+BURGER KING,-11.53,restaurants,restaurants,restaurants,0.946
+Disney Plus,-1.93,multimedia,multimedia,multimedia,0.964
+Disney Plus,-6.63,multimedia,multimedia,multimedia,0.967
+BARBER SHOP,-53.64,hairdresser,hairdresser,hairdresser,0.979
+INTERMARCHE DAC,-4.13,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.861
+CHAMAS TACOS,-4.62,restaurants,restaurants,restaurants,0.924
+E LECLERC,-23.36,supermarkets,supermarkets,supermarkets,0.983
+KEOLIS HAINAUT,-1.94,transport_means,transport_means,transport_means,0.941
+AUCHAN SUPERMAR,-13.91,supermarkets,supermarkets,supermarkets,0.967
+CREATE,-26.15,hairdresser,restaurants,hairdresser,0.323
+CASINO SHOP,-34.06,supermarkets,supermarkets,supermarkets,0.894
+MCDO LOHEARCHES,-24.05,restaurants,restaurants,restaurants,0.948
+FRESH,-4.79,supermarkets,supermarkets,supermarkets,0.962
+AREAS MARSEILLE,-15.81,restaurants,restaurants,restaurants,0.844
+SA   SA COURTANO,-20.31,supermarkets,supermarkets,supermarkets,0.942
+SUPER U,-13.6,supermarkets,supermarkets,supermarkets,0.946
+LECLERC PSC,-4.3,supermarkets,supermarkets,supermarkets,0.97
+Google One,-3.06,multimedia,multimedia,multimedia,0.974
+PHARMACIE FORUM,-22.67,pharmacies,pharmacies,pharmacies,0.976
+AUTOROUTES DU S,-6.03,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+CASH SERVICES,-370.0,atm,atm,atm,0.973
+APPLE.COM/BILL,-11.8,multimedia,multimedia,multimedia,0.946
+MC DONALD S  SC,-5.17,restaurants,restaurants,restaurants,0.966
+APPLE.COM/BILL,-3.06,multimedia,multimedia,multimedia,0.943
+SAS  BDMS DISTRIBUTION,-41.68,supermarkets,supermarkets,supermarkets,0.877
+HIPPOPOTAMUS,-15.21,restaurants,restaurants,restaurants,0.925
+SUBWAY,-1.79,restaurants,restaurants,restaurants,0.978
+MC DONALDS,-6.83,restaurants,restaurants,restaurants,0.967
+FDJ,-145.19,betting,betting,betting,0.994
+Betclic,-35.67,betting,betting,betting,0.986
+MCDO,-43.82,restaurants,restaurants,,0.977
+QUICK ANTILLES,-44.24,restaurants,supermarkets,supermarkets,0.527
+CARREFOUR CITY,-33.44,supermarkets,supermarkets,supermarkets,0.979
+APPLE.COM/BILL,-9.13,multimedia,multimedia,multimedia,0.964
+FDJ OBGF,-13.96,betting,betting,betting,0.98
+RETRAIT DAB,-20.0,atm,atm,atm,0.957
+GIE PMU,-6.95,betting,betting,betting,0.846
+PAYPAL *ITUNESAPPST APPLE,-15.08,multimedia,multimedia,multimedia,0.946
+APPLE.COM/BILL,-1214.42,multimedia,multimedia,multimedia,0.949
+APPLE.COM/BILL,-0.9,multimedia,multimedia,multimedia,0.959
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+TOTAL,-3.42,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.941
+Netflix.com,-26.62,multimedia,multimedia,multimedia,0.954
+CRUNCHYROLL.COM,-25.99,multimedia,multimedia,multimedia,0.965
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.964
+Google YouTube,-1.71,multimedia,multimedia,multimedia,0.88
+UBER * PENDING,-5.34,transport_means,transport_means,transport_means,0.945
+RETRAIT DAB,-80.0,atm,atm,atm,0.965
+SMTPC,-8.45,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.876
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+NETFLIX.COM,-4.57,multimedia,multimedia,multimedia,0.951
+LA BANQUE POSTALE,-120.0,transport_means,atm,atm,0.987
+APPLE.COM/BILL,-6.54,multimedia,multimedia,multimedia,0.945
+GRAND FRAIS,-6.52,supermarkets,supermarkets,supermarkets,0.983
+UBR* PENDING.UBER.COM,-1.32,transport_means,transport_means,transport_means,0.969
+MONOPRIX,-5.92,supermarkets,supermarkets,supermarkets,0.942
+MC DONALDS,-2.32,restaurants,restaurants,restaurants,0.976
+APPLE.COM/BILL,-6.45,multimedia,multimedia,multimedia,0.964
+AUTOROUTES DU S,-4.61,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.992
+PAYPAL *PMNTSBVEATS,-8.25,restaurants,restaurants,restaurants,0.983
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.964
+AMAZON EU SARL,-28.92,others_shopping,others_shopping,others_shopping,0.957
+CARREFOUR MARKET,-11.35,supermarkets,supermarkets,supermarkets,0.997
+COMMUNE DE PAU,-21.74,transport_means,transport_means,,0.909
+MAC DONALD'S,-1.96,restaurants,restaurants,restaurants,0.979
+INTERMARCHE,-60.97,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-4.69,supermarkets,supermarkets,supermarkets,0.967
+INTERMARCHE,-6.62,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR CITY,-8.67,supermarkets,supermarkets,supermarkets,0.971
+PAYPAL *DOTT DOTT SCOOTER,-1.88,transport_means,transport_means,transport_means,0.936
+RETRAIT DAB,-0.0,atm,atm,atm,0.932
+Dott bike ride,-2.84,transport_means,transport_means,transport_means,0.992
+CARREFOUR CITY,-19.67,supermarkets,supermarkets,supermarkets,0.971
+FRANCK PROVOST,-15.0,hairdresser,hairdresser,hairdresser,0.899
+CARREFOUR MARKET,-3.61,supermarkets,supermarkets,supermarkets,0.997
+CASH SERVICES,-290.0,atm,atm,atm,0.972
+LIDL,-84.1,supermarkets,supermarkets,supermarkets,0.976
+HPY*CIRCUS,-20.0,betting,betting,betting,0.87
+LIDL,-5.98,supermarkets,supermarkets,supermarkets,0.978
+NETFLIX.COM,-6.25,multimedia,multimedia,multimedia,0.951
+TISSEO OPEN PAY,-5.85,transport_means,transport_means,transport_means,0.952
+AMAZON EU SARL,-11.27,others_shopping,others_shopping,others_shopping,0.953
+PAYPAL *ITUNESAPPST APPLE,-16.3,multimedia,multimedia,multimedia,0.942
+APPLE.COM/BILL,-1.91,multimedia,multimedia,multimedia,0.987
+TOUSUNPEUSAUVAGE,-15.33,restaurants,restaurants,,0.64
+EURL TALIMAP,-49.9,supermarkets,supermarkets,supermarkets,0.88
+CARREFOUR IVRY,-41.8,supermarkets,supermarkets,,0.904
+INTERMARCHE,-13.92,supermarkets,supermarkets,supermarkets,0.952
+NETFLIX.COM,-6.99,multimedia,multimedia,multimedia,0.952
+LA BANQUE POSTALE,-50.0,atm,atm,atm,0.985
+EURL TALIMAP,-14.53,supermarkets,supermarkets,supermarkets,0.846
+CARREFOUR CONTACT,-52.12,supermarkets,supermarkets,supermarkets,0.908
+LA BANQUE POSTALE,-60.0,atm,atm,atm,0.986
+Disney Plus,-1.88,multimedia,multimedia,multimedia,0.97
+APPLE.COM/BILL,-2.24,multimedia,multimedia,multimedia,0.963
+LA BANQUE POSTALE,-40.0,atm,atm,atm,0.985
+WINAMAX FR,-50.0,betting,betting,betting,0.951
+CARREFOUR CITY,-3.8,supermarkets,supermarkets,supermarkets,0.971
+BURGER KING,-22.18,restaurants,restaurants,restaurants,0.935
+Betclic,-44.64,betting,betting,betting,0.989
+SERVICE NAVIGO,-12.21,transport_means,transport_means,transport_means,0.981
+PAYPAL *PMNTSBVEATS,-11.29,restaurants,restaurants,restaurants,0.985
+FIVE GUYS,-5.87,restaurants,restaurants,restaurants,0.96
+TOTAL,-11.48,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.971
+FRANPRIX,-32.18,supermarkets,supermarkets,supermarkets,0.947
+PAYPAL *ITUNESAPPST APPLE,-3.49,multimedia,multimedia,multimedia,0.939
+AUCHAN SUPERMAR,-2.4,supermarkets,supermarkets,supermarkets,0.838
+UBR* PENDING.UBER.COM,-5.67,transport_means,transport_means,transport_means,0.943
+CARREFOUR CITY,-62.08,others_shopping,supermarkets,supermarkets,0.974
+APPLE.COM/BILL,-28.0,multimedia,multimedia,multimedia,0.88
+PROXI,-34.58,supermarkets,supermarkets,supermarkets,0.929
+PHARMACIE PALAI,-20.02,pharmacies,pharmacies,,0.88
+LA BANQUE POSTALE,-80.0,atm,atm,atm,0.986
+CARREFOUR MARKET,-52.25,supermarkets,supermarkets,supermarkets,0.998
+ANIMEDIGITALNETWORK,-9.99,multimedia,multimedia,multimedia,0.788
+E.LECLERC WEB,-0.14,supermarkets,supermarkets,supermarkets,0.97
+CARREFOUR EXPRESS,-8.45,supermarkets,supermarkets,supermarkets,0.94
+INTERMARCHE,-35.9,supermarkets,supermarkets,supermarkets,0.952
+BETCLIC,-10.0,betting,betting,betting,0.987
+AUCHAN SUPERMAR,-21.93,supermarkets,supermarkets,supermarkets,0.966
+BETCLIC,-17.88,betting,betting,betting,0.987
+CARREFOUR CITY,-8.96,supermarkets,supermarkets,supermarkets,0.976
+INTERMARCHE,-12.86,supermarkets,supermarkets,supermarkets,0.953
+GOOGLE *Summer Wallpap,-4.46,multimedia,multimedia,multimedia,0.887
+MCDONALDS,-18.29,restaurants,restaurants,restaurants,0.965
+CARREFOUR EXPRESS,-17.2,supermarkets,supermarkets,supermarkets,0.937
+AIR FRANCE,-115.51,travel_means,travel_means,travel_means,0.618
+INTERMARCHE,-11.87,supermarkets,supermarkets,supermarkets,0.936
+APPLE.COM/BILL,-24.86,multimedia,multimedia,multimedia,0.965
+Burger King,-330978.29,supermarkets,restaurants,restaurants,0.96
+GIE PMU,-72.9,betting,betting,betting,0.99
+MC DONALD S,-10.79,restaurants,restaurants,restaurants,0.972
+PAYPAL *ITUNESAPPST APPLE,-3.19,multimedia,multimedia,multimedia,0.964
+APPLE.COM/BILL,-11.17,betting,multimedia,multimedia,0.95
+MCDONALDS,-7.66,restaurants,restaurants,restaurants,0.964
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.97
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.899
+Netflix.com,-16.8,multimedia,multimedia,multimedia,0.953
+FDJ,-8.94,betting,betting,betting,0.994
+SNCF-VOYAGEURS,-942.35,travel_means,travel_means,travel_means,0.934
+DOMINO'S PIZZA,-5.54,restaurants,restaurants,restaurants,0.903
+APPLE.COM/BILL,-19.48,multimedia,multimedia,multimedia,0.965
+SNCFGETCMPELLSR,-2.51,travel_means,travel_means,travel_means,0.924
+Netflix.com,-8.52,multimedia,multimedia,multimedia,0.925
+CTS DA SC,-1.2,transport_means,restaurants,,0.565
+UBER   *ONE MEMBERSHIP,-2.57,transport_means,transport_means,transport_means,0.935
+APPLE.COM/BILL,-9.99,multimedia,multimedia,multimedia,0.971
+Betclic,-19.45,betting,betting,betting,0.987
+APPLE.COM/BILL,-82.75,multimedia,multimedia,multimedia,0.948
+TCL,-45.87,travel_means,travel_means,travel_means,0.952
+APPLE.COM/BILL,-3.92,multimedia,multimedia,multimedia,0.963
+DIVIA DAT,-3.23,transport_means,transport_means,transport_means,0.92
+Betclic,-10.0,betting,betting,betting,0.987
+Netflix.com,-16.0,multimedia,multimedia,multimedia,0.927
+AMAZON EU SARL,-25.62,others_shopping,others_shopping,others_shopping,0.957
+FLIX,-31.74,travel_means,transport_means,transport_means,0.761
+RATP,-0.99,transport_means,transport_means,transport_means,0.97
+APPLE.COM/BILL,-9.82,multimedia,multimedia,multimedia,0.95
+APPLE.COM/BILL,-0.64,multimedia,multimedia,multimedia,0.941
+Netflix.com,-4.75,multimedia,multimedia,multimedia,0.951
+FRANPRIX,-19.54,supermarkets,supermarkets,supermarkets,0.956
+RETRAIT DAB,-30.0,atm,atm,atm,0.96
+ESCOTA,-65.43,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.953
+CARREFOUR CHAMB,-1.94,supermarkets,supermarkets,supermarkets,0.876
+APPLE.COM/BILL,-13.13,multimedia,multimedia,multimedia,0.964
+FRANCK PROVOST,-4.36,hairdresser,hairdresser,hairdresser,0.953
+LA BANQUE POSTALE,-1890.0,atm,atm,atm,0.991
+INTERMARCHE,-29.62,supermarkets,supermarkets,supermarkets,0.952
+GRAND FRAIS,-3.63,supermarkets,supermarkets,supermarkets,0.982
+DISNEY PLUS,-7.12,multimedia,multimedia,multimedia,0.947
+CARREFOUR CITY,-6.56,supermarkets,supermarkets,supermarkets,0.976
+CARREFOURMARKET,-8.22,supermarkets,supermarkets,supermarkets,0.809
+CARREFOUR.FR,-14.95,supermarkets,supermarkets,supermarkets,0.968
+INTERMARCHE,-67.71,supermarkets,supermarkets,supermarkets,0.936
+CARREFOUR MARKET,-18.62,supermarkets,supermarkets,supermarkets,0.997
+CARREFOURMARKET,-12.72,supermarkets,supermarkets,supermarkets,0.945
+WINAMAX FR,-70.95,betting,betting,betting,0.949
+CARREFOUR MARKET,-7.06,supermarkets,supermarkets,supermarkets,0.997
+INTERMARCHE,-17.22,supermarkets,supermarkets,supermarkets,0.953
+Netflix.com,-1.95,multimedia,multimedia,multimedia,0.92
+LE 138,-15.6,restaurants,restaurants,restaurants,0.971
+NETTO,-3.26,supermarkets,supermarkets,supermarkets,0.921
+MC DONALDS,-16.23,restaurants,restaurants,restaurants,0.967
+CHICKEN STREET,-35.66,restaurants,restaurants,restaurants,0.924
+RETRAIT DAB,-40.0,atm,atm,atm,0.961
+PHARMACIE MADELEINE,-8.46,pharmacies,pharmacies,,0.948
+MC DONALD S,-5.71,restaurants,restaurants,restaurants,0.976
+CARREFOUR CITY,-34.07,supermarkets,supermarkets,supermarkets,0.967
+UBR* PENDING.UBER.COM,-7.25,transport_means,transport_means,transport_means,0.937
+CASH SERVICES,-40.0,atm,atm,atm,0.962
+MONOPRIX,-4.65,supermarkets,supermarkets,supermarkets,0.949
+FRANPRIX,-8.49,others_shopping,supermarkets,supermarkets,0.949
+GDE PHARMACIE,-11.55,pharmacies,pharmacies,,0.993
+CARREFOUR EXPRES,-20.29,supermarkets,supermarkets,supermarkets,0.966
+WINAMAX FR,-9.68,betting,betting,betting,0.933
+COFIROUTE,-12.66,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.946
+UBER   *ONE MEMBERSHIP,-10.56,transport_means,transport_means,transport_means,0.903
+PMU INTERNET,-14.24,betting,betting,betting,0.973
+WINAMAX FR,-16.27,betting,betting,betting,0.934
+E.LECLERC WEB,-20.44,supermarkets,supermarkets,supermarkets,0.976
+INTERMARCHE,-3.41,supermarkets,supermarkets,supermarkets,0.936
+MONOPRIX,-4.72,supermarkets,supermarkets,supermarkets,0.942
+WINAMAX FR,-4.37,betting,betting,betting,0.959
+INTERMARCHE,-75.03,supermarkets,supermarkets,supermarkets,0.936
+AMAZON EU SARL,-16.38,others_shopping,others_shopping,others_shopping,0.955
+SAS  EXPANDIS,-5.48,supermarkets,supermarkets,supermarkets,0.971
+MCDONALD'S,-0.41,restaurants,restaurants,restaurants,0.943
+PHARMACIE DE LA,-4.68,supermarkets,pharmacies,pharmacies,0.992
+UBR* PENDING.UBER.COM,-259.7,transport_means,transport_means,transport_means,0.908
+FDJ OBGF,-145.35,betting,betting,betting,0.926
+CARREFOUR CITY,-3.07,supermarkets,supermarkets,supermarkets,0.971
+CARREFOUR,-1.27,supermarkets,supermarkets,supermarkets,0.962
+CARREFOUR,-13.28,supermarkets,supermarkets,supermarkets,0.962
+UBR* PENDING.UBER.COM,-2.6,transport_means,transport_means,transport_means,0.96
+MATCH,-19.71,supermarkets,supermarkets,supermarkets,0.883
+APPLE.COM/BILL,-12.08,multimedia,multimedia,multimedia,0.946
+CARREFOURMARKET,-5380.51,supermarkets,supermarkets,supermarkets,0.942
+Google Surprise Wallp,-2.37,multimedia,multimedia,,0.909
+BURGER KING,-26.9,restaurants,restaurants,restaurants,0.928
+CARREFOUR EXPR,-21.08,supermarkets,supermarkets,supermarkets,0.977
+CARREFOURMARKET,-29.27,supermarkets,supermarkets,supermarkets,0.944
+MINI MARKET,-7.42,supermarkets,supermarkets,supermarkets,0.956
+SUPERMARCHE MATCH,-3.71,supermarkets,supermarkets,supermarkets,0.959
+E.LECLERC WEB,-6.5,supermarkets,supermarkets,supermarkets,0.971
+JEAN LOUIS DAVID,-12.04,hairdresser,hairdresser,hairdresser,0.838
+MCDONALD'S,-1.71,restaurants,restaurants,restaurants,0.946
+FEUILLETTE,-6.79,restaurants,restaurants,restaurants,0.68
+APPLE.COM/BILL,-7.99,multimedia,multimedia,multimedia,0.945
+APPLE.COM/BILL,-0.51,multimedia,multimedia,multimedia,0.901
+INTERMARCHE,-74.39,supermarkets,supermarkets,supermarkets,0.956
+MONOPRIX,-0.7,supermarkets,supermarkets,supermarkets,0.959
+FDJ OBGF,-4.49,betting,betting,betting,0.985
+GRILL ISTANBUL,-9.35,restaurants,restaurants,restaurants,0.943
+MC DONALD'S,-29.51,restaurants,restaurants,restaurants,0.973
+CARREFOUR CITY,-0.05,supermarkets,supermarkets,supermarkets,0.977
+CANAL PLUS FR,-0.5,multimedia,multimedia,multimedia,0.972
+CARREFOUR,-6.35,supermarkets,supermarkets,supermarkets,0.962
+BELBIM AS. ULASIM,-5.99,transport_means,transport_means,transport_means,0.618
+LA BANQUE POSTALE,-50.0,atm,atm,atm,0.985
+INTERMARCHE,-39.69,supermarkets,supermarkets,supermarkets,0.952
+LE CRSITAL,-9.94,restaurants,restaurants,,0.881
+WINAMAX FR,-31.06,betting,betting,betting,0.953
+TPS MONTALBANAIS,-9.51,transport_means,transport_means,,0.409
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.964
+STATION SERVICE,-55.86,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.912
+UBER *LIME HELP.UBER.COM,-0.05,transport_means,transport_means,transport_means,0.935
+AUTOROUTES DU S,-3.16,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.986
+Google Play Books,-17.17,multimedia,multimedia,multimedia,0.987
+APPLE.COM/BILL,-2173.87,multimedia,multimedia,multimedia,0.966
+ROYAL KEBAB,-24.88,restaurants,restaurants,restaurants,0.839
+APPLE.COM/BILL,-27.85,others_shopping,multimedia,multimedia,0.947
+SERVICE NAVIGO,-9.86,transport_means,transport_means,transport_means,0.962
+RETRAIT DAB,-50.0,atm,atm,atm,0.962
+QUICK,-26.45,restaurants,restaurants,restaurants,0.953
+APPLE.COM/BILL,-6.99,multimedia,multimedia,multimedia,0.9
+CARREFOUR CONTACT,-85.32,supermarkets,supermarkets,supermarkets,0.91
+UBER   *ONE MEMBERSHIP,-1.99,transport_means,transport_means,transport_means,0.963
+RETRAIT DAB,-40.0,atm,atm,atm,0.961
+CARREFOUR CONTACT,-10.02,supermarkets,supermarkets,supermarkets,0.91
+APPLE.COM/BILL,-3.09,multimedia,multimedia,multimedia,0.963
+AUCHAN SUPERMAR,-12.56,supermarkets,supermarkets,supermarkets,0.889
+MICROSOFT*SUBSCRIPTION,-4.22,multimedia,multimedia,multimedia,0.914
+APPLE.COM/BILL,-9.68,multimedia,multimedia,multimedia,0.945
+SANEF AUTOROUTE,-9.71,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.998
+SA   COOP ATLANTIQUE 3,-1.92,supermarkets,supermarkets,supermarkets,0.788
+FRANCK PROVOST,-113.82,hairdresser,hairdresser,hairdresser,0.978
+PAYPAL *UBER BV,-1.4,transport_means,transport_means,transport_means,0.941
+DeezerFR DEEZER,-10.04,betting,multimedia,multimedia,0.945
+CARREFOURMARKET,-4.03,restaurants,supermarkets,supermarkets,0.946
+PRET A MANGER,-6.65,restaurants,restaurants,restaurants,0.887
+MC DONALD'S,-18.17,restaurants,restaurants,restaurants,0.973
+MC DONALD S,-8.85,restaurants,restaurants,restaurants,0.977
+LA BANQUE POSTALE,-20.0,atm,atm,atm,0.983
+APPLE.COM/BILL,-2.04,multimedia,multimedia,multimedia,0.943
+E LECLERC,-15.16,supermarkets,supermarkets,supermarkets,0.983
+APPLE.COM/BILL,-20.24,multimedia,multimedia,multimedia,0.946
+PAYPAL *PMNTSBVEATS,-13.35,restaurants,restaurants,restaurants,0.961
+ESCOTA,-12.07,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.972
+CARREFOUR,-8.64,supermarkets,supermarkets,supermarkets,0.962
+CARREFOUR CITY,-54.38,supermarkets,supermarkets,supermarkets,0.975
+VIVAL,-9.21,supermarkets,supermarkets,supermarkets,0.964
+PROXI,-6.61,supermarkets,supermarkets,supermarkets,0.927
+CARREFOURMARKET,-5.19,supermarkets,supermarkets,supermarkets,0.958
+EASYTAVIE.COM,-9.89,restaurants,restaurants,restaurants,0.779
+APPLE.COM/BILL,-0.5,multimedia,multimedia,multimedia,0.962
+MONOP4801,-14.13,supermarkets,supermarkets,supermarkets,0.897
+Calao 227,-4.51,supermarkets,supermarkets,supermarkets,0.857
+AREA NFC,-13.13,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.565
+Betclic,-5.89,betting,betting,betting,0.971
+DEPT DE LA CHARENTE-MARIT,-13.31,tolls_gas_stations,restaurants,,0.438
+MICROSOFT*SUBSCRIPTION,-6.15,multimedia,multimedia,multimedia,0.907
+GIE PMU,-9.45,betting,betting,betting,0.99
+APPLE.COM/BILL,-27.28,multimedia,multimedia,multimedia,0.963
+AUCHAN.FR,-8.26,supermarkets,supermarkets,supermarkets,0.926
+CARREFOUR CITY,-1.86,supermarkets,supermarkets,supermarkets,0.967
+APPLE.COM/BILL,-2.86,multimedia,multimedia,multimedia,0.963
+CASH SERVICES,-50.0,atm,atm,atm,0.963
+CARREFOUR MARKET,-22.19,supermarkets,supermarkets,supermarkets,0.997
+BURGER S,-42.45,restaurants,restaurants,restaurants,0.968
+BARBER SHOP,-17.16,hairdresser,hairdresser,hairdresser,0.956
+CARREFOUR CITY,-12.12,restaurants,supermarkets,supermarkets,0.967
+JEAN LOUIS DAVID,-26.3,hairdresser,hairdresser,hairdresser,0.949
+ESCOTA,-43.42,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.978
+SC.FRANPRIX,-1.09,supermarkets,supermarkets,supermarkets,0.941
+INTERMARCHE MASC,-63.39,supermarkets,supermarkets,supermarkets,0.93
+SANEF AUTOROUTE,-72.56,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.994
+SANEF AUTOROUTE,-20.72,tolls_gas_stations,tolls_gas_stations,tolls_gas_stations,0.997
+MAMP Mobilites,-2.28,travel_means,travel_means,travel_means,0.891
+GRAND FRAIS,-1.61,supermarkets,supermarkets,supermarkets,0.987
+BURGER KING,-6.67,restaurants,restaurants,restaurants,0.929
+CASH SERVICES,-380.0,atm,atm,atm,0.973
+CARREFOURMARKET,-1.11,supermarkets,supermarkets,supermarkets,0.952
+SOCOMEX,-40.37,supermarkets,supermarkets,supermarkets,0.872
+MC DONALD'S,-3.63,restaurants,restaurants,restaurants,0.949
+GOOGLE *Summer Wallpap,-858.99,multimedia,multimedia,multimedia,0.936
+APPLE.COM/BILL,-1.92,multimedia,multimedia,multimedia,0.924
+LE DIPLOMATE,-54.06,supermarkets,restaurants,,0.476
+MC DONALDS,-9.3,restaurants,restaurants,restaurants,0.978
+INTERMARCHE,-3.46,supermarkets,supermarkets,supermarkets,0.954
+WINAMAX FR,-5.33,betting,betting,betting,0.939
+MC DONALD'S,-2.1,restaurants,restaurants,restaurants,0.97
+LA MAZETTE,-11.24,restaurants,restaurants,,0.658
+SERVICE NAVIGO,-1.32,transport_means,transport_means,transport_means,0.911
+BETCLIC,-30.88,betting,betting,betting,0.99
+MCDONALDS,-6.25,restaurants,restaurants,restaurants,0.963
+WINAMAX FR,-9.02,betting,betting,betting,0.933
+PAYPAL *ITUNESAPPST APPLE,-14.74,multimedia,multimedia,multimedia,0.965
+INTERMARCHE,-10.81,supermarkets,supermarkets,supermarkets,0.936
+GIE PMU,-4.65,betting,betting,betting,0.991
